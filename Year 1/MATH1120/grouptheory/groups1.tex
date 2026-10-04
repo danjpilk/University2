@@ -1,0 +1,337 @@
+\documentclass{article}
+\usepackage[noindent, 
+fancytheorems, 
+fancyproofs, nokoma]{mxr}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\graphicspath{{./images/}}
+\usepackage{physics}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\AtBeginDocument{\RenewCommandCopy\qty\SI}
+\newcommand{\veca}[1]{\mathbf{#1}}
+\DeclareMathOperator{\arsinh}{arsinh}
+\title{Group Theory}
+\author{mxr}
+\date{\today}
+\begin{document}
+\maketitle
+\section{Group Definitions}
+\subsection{Motivation}
+What is a group? Why is it useful? What does it do? \\ 
+These are all interesting questions, that are open to 
+many interpretations. A group is a set with a binary operation
+that satisfies the \vocab{group axioms}. The whole concept of
+a group is used to handle lots of different mathematical concepts.
+Perhaps a 'cool' example would be the Rubik's Cube Group. \\ 
+Now this is actually pretty interesting, (at least in my own personal opinion!). 
+\section*{The Rubik's Cube Group}
+Perhaps if you aren't familiar with a Rubik's Cube, let me illustrate you
+to what a 'unsolved' Rubik's Cube looks like. \\ 
+\includegraphics[width=0.5\textwidth]{images/rubix.png} \\ 
+The Rubik's Cube group represents the different moves you can take onto the cube. If you are not familiar with
+how a Rubik's Cube works, you can move each individual column or row of the cube, with the aim being to 'solve it'. 
+This is where every side of the cube is the same colour. \\
+Right so, how does this relate to group theory? \\ 
+David Singmaster, a mathematician in Combinatorics and Number Theory, created the notation we 
+use to describe different moves onto the Cube. I won't listen them all but $\mathbf{L}$ would turn the left face clockwise. 
+You may be able to come back and see how the Rubik's Cube group is a group and that it is \vocab{non-abelian}. Let's move onto
+the definitions of a group and it's axioms.
+\newpage 
+\subsection{What is a Group?}
+Now that you know why we have groups, let's lay out the definitions and group axioms. 
+\begin{definition}[Group Axioms]
+    A group is a set $G$ with a binary operation $*$ that satisfies the following axioms:
+    \begin{itemize}
+        \item \textbf{Closure}: $\forall \footnote{$\forall$ denotes 'for all'} a, b \in G$, $a * b \in G$.
+        \item \textbf{Associativity}: $\forall a, b, c \in G$, $(a * b) * c = a * (b * c)$.
+        \item \textbf{Identity Element}: $\exists \footnote{$\exists$ denotes 'there exists'} e \in G$ such that $\forall a \in G$, $e * a = a * e = a$.
+        \item \textbf{Inverse Element}: For each element $a \in G$, $\exists a^{-1} \in G$ such that $a * a^{-1} = a^{-1} * a = e$.
+    \end{itemize}
+\end{definition}
+\begin{definition}[Cartesian Product]
+    Let $X$ and $Y$ be sets. Then the \emph{Cartesian Product} of $X$ and $Y$ is the set of all \emph{ordered} pairs 
+    of elements of $X$ and $Y$ 
+    \[ X \times Y = \{(x,y): x \in X, y \in Y\} \]
+    Therefore, 
+    \[\{1,2\} \times \{2,3\} = \{(1,2), (1,3), (2,2) (2,3)\} \]
+    Since we are considering \emph{ordered} pairs, $\{(1,2)\}$ and $\{(2,1)\}$ are clearly different elements 
+    (Although $S_1 = \{1,2\}$ and $S_2 = \{2,1\}$ are the same (That's because they are sets)). 
+\end{definition}
+A good example of the Cartesian Product is the 2D Cartesian coordinate plane, namely the $x-y$ plane denoted by $\mathbb{R}^2$, we can 
+write $X \times X = X^2$ so $\mathbb{R} \times \mathbb{R} = \mathbb{R}^2$ 
+\[ \mathbb{R}^2 = \{(x,y) : x,y \in \mathbb{R}\} \]
+\newpage
+\begin{definition}[Function]
+    A function is a triple, consisting of the following three items:
+    \begin{itemize}
+        \item Set $X$, the domain
+        \item Set $Y$, the codomain
+        \item A rule for associating a \emph{single} element of $Y$ to every element of $X$
+    \end{itemize}
+    We write $f: X \rightarrow Y$ to indicate a function with domain $X$ and codomain $Y$. Such as the following function, $f: \mathbb{R} \rightarrow 
+    \mathbb{R}, f(x) = x^2$ is the function which squares all real numbers. 
+\end{definition}
+\begin{definition}[Binary Operation]
+    Let $Y$ be a set. A binary operation $*$ on $X$ is a rule which assigns to each pair of elements $x$ and $y$ in $X$ an element $x * y \in X$. So we can
+    write this as $*: X \times X \rightarrow X$. \\ 
+    Even though $*$ is a function we write it as $x * y$ instead of $*(x,y)$. $x * y$ must \emph{always} be an element of $X$, this is known as the closure property for 
+    binary operations. 
+\end{definition}
+\begin{example}
+    Is $-$ a binary operation on $\mathbb{N}$?. \\ 
+    Well, 
+    \begin{align*}
+        3 - 2 &= 1  &1 \in \mathbb{N} \\ 
+        999-1 &= 998 &998 \in \mathbb{N} \\
+        1 - 2 &= -1 &-1 \not \in \mathbb{N}  
+    \end{align*}
+    Since $-1 \not \in \mathbb{N}$, $-$ is not a binary operation on $\mathbb{N}$ since it is not \emph{closed}
+\end{example}
+\section*{Notation}
+Groups are often referred as $(G,*)$, with $G$ being the set and $*$ being the binary operation. 
+Perhaps an example would be $\left(\mathbb{R}, +\right)$. Let's prove that $\left(\mathbb{R}, +\right)$ is a group!
+\begin{example}
+    Consider the group $\left(\mathbb{R}, +\right)$. Let's check our axioms:
+    \begin{itemize}
+        \item Closure - Well, if we take two real numbers and add them together we will get another real number. Therefore $\left(\mathbb{R}, +\right)$ is closed under addition.
+        \item Associativity - Addition is associative, so $\left(\mathbb{R}, +\right)$ is associative.
+        \item Identity Element - The identity element for addition is $0$, since $0 + a = a + 0 = a$, $a \in \mathbb{R}$. 
+        \item Inverse element - The inverse element for addition is $-a$, since $a + (-a) = (-a) + a = 0$, $a \in \mathbb{R}$. 
+    \end{itemize}
+\end{example}
+You should also know that $|G|$ or $\ord{G}$ denotes the \vocab{order} of the group, which is just the number of elements in the group. The order 
+of an element is also denoted by $|a|$ or $\ord{a}$, which is the smallest positive integer $n$ that satisfies $a^n = e$. \\ 
+Let's prove two things about groups. $\# 1$ being the \emph{uniqueness} of the identity element and $\# 2$ being the \emph{uniqueness} of the 
+inverse element. 
+\begin{proof}[Uniqueness of Identity Element] 
+    Take a general group $(G,*)$. Consider that it has two identity elements, $e$ and $e'$.
+    \begin{align*}
+     e * e' = e' \quad e * e' = e
+    \end{align*}
+    This implies $e=e'$. Therefore the identity element is unique.
+\end{proof}
+\begin{proof}[Uniqueness of Inverse Element] 
+    For $a,b,c \in G$ 
+    \begin{align*}
+    a * b = a * c = e 
+    \end{align*}
+    We operate $*$ by $a^{-1}$ on both sides to obtain
+    \begin{align*}
+    a^{-1} * (a * b) &= a*^{-1} * (a * c) \\
+    \implies b = c
+    \end{align*}
+\end{proof}
+\newpage
+\begin{example}
+    Let's look at an example of proving a set of elements and it's binary opeation is a group, perhaps slightly more rigorously than the previous example. \\ 
+    Show that $G = \mathbb{Z}, x * y = x + y - 1$ is a group. \\ 
+    \begin{itemize}
+        \item Closure - $x * y = x + y - 1$, since $x,y \in \mathbb{Z}$ and $1 \in \mathbb{Z}$ and that $+$ and $-$ are closed under $\mathbb{Z}$, we can say that 
+        $(G,*)$ satisfies the closure axiom.
+        \item Identity - $\exists y \in G$ such that $x * y = x$, so $x + y - 1 = x$, we can clearly see that $y = 1$, hence $e = 1$ and $1 \in \mathbb{Z}$, so $(G,*)$ satisfies 
+        the identity axiom. 0
+        \item Associativity - $x * (y* z) = (x*y)*z$ \\
+        So, $x*(y + z - 1) = x + y + z - 2$ and $ (x+y-1)*z = x + y + z -2$ then since both sides of our equation are the same, so $(G,*)$ satisfies the associativity axiom.
+        \item Inverse - $\exists y \in G, x * y = e = y * x$ \\ 
+        So $x * y = e$ and since $e = 1$, we just need to solve the equation $x + y - 1 = 1, x + y = 2$ hence $y = 2-x$, substituting back into our original equation 
+        we get $x + 2 - x - 1=1$ which holds true, it also holds true for $y * x$.
+    \end{itemize}
+\end{example}
+\begin{law}[Generalised Associative Law]
+Let $S$ be a set and $*$ be a binary operation on $S$. Suppose that $*$ is an associative binary operation; 
+\[ a * (b*c) = (a*b)*c, \forall a,b,c \in S \]
+Then for any positive integer $n$, every possible paranthesisation of the expression:
+\[ a_1 * a_2 * \cdots * a_n \]
+is equivalent.
+\end{law}
+\begin{remark}
+    The proof can be found at \\ \url{https://groupprops.subwiki.org/wiki/Associative_implies_generalized_associative}
+\end{remark}
+\newpage 
+\begin{lemma}[Cancellation Laws]
+    This is just a defined version of our proofs for the uniqueness of identity + inverses applied generally. \\ 
+    Let $G$ be a group and $a,b,c \in G$. Then the following hold true:
+    \begin{itemize}
+        \item $ab = ac$ then $b = c$
+        \item $ba = ca$ then $b = c$
+    \end{itemize}
+\end{lemma}
+\begin{proof}
+    We can do the first one by applying the \emph{left} inverse on the expression
+    \begin{align}
+        a^{-1} * ab &= a^{-1} * ac \\
+        (a^{-1} * a) * b &= (a^{-1} * a) * c \\
+        e * b &= e * c \\
+        \implies b &= c 
+    \end{align}
+    We can do the second one by applying the \emph{right} inverse on the expression
+    \begin{align}
+        ba * a^{-1} &= ca * a^{-1} \\
+        b * (a * a^{-1}) &= c * (a * a^{-1}) \\
+        b * e &= c * e \\
+        \implies b &= c
+    \end{align}
+\end{proof}
+\begin{lemma}[Socks-Shoes Lemma]
+    Suppose $G$ is a group and $x,y \in G$. Then $(xy)^{-1} = y^{-1}x^{-1}$.
+    \end{lemma}
+\begin{proof}
+    Apply $(x*y)$ to the left:
+    \begin{align*}
+        (x*y) * (x*y)^{-1} &= e& \\
+        (x* (y*(x*y)^{-1})) &= e& \quad \text{Associativity of} \ * \\
+        x^{-1} * x * (y * (x*y)^{-1}) &= x^{-1}& \quad \text{Apply left inverse of} \ x \\  
+        (y* (x*y)^{-1}) &= x^{-1}& \\ 
+        (y^{-1} * y) * (x * y)^{-1} &= y^{-1} x^{-1}& \quad \text{Apply left inverse of} \ y \\
+        (x*y)^{-1} = y^{-1}x^{-1}
+    \end{align*}
+\end{proof}
+\section*{Abelian Groups}
+A group is \vocab{abelian} if the binary operation is commutative. 
+\begin{definition}
+    A group $(G,*)$ is abelian if $\forall a, b \in G$, $a * b = b * a$.
+\end{definition}
+An example would be the group $\left(\mathbb{R}, +\right)$, since addition is commutative. \\ 
+However, a non-abelian group could be the Rubik's Cube group, since the \vocab{order} of the cube moves matters. 
+Another example would be a group of $2 \times 2$ invertible matrices under matrix multiplication, namely because matrix multiplication is not commutative.
+\newpage
+\section*{Cayley Tables}
+Cayley Tables are used to represent what elements are generated by the binary operation. Do you remember the multiplication tables 
+from primary school? It's like that for groups. \
+\begin{example}
+    Consider the set $G = \{0,1,2,3,4\}$ with the binary operation of addition modulo 5. ($+_{5}$). This is the following Cayley Table:
+    \begin{center}
+        \begin{tabular}{c|ccccc}
+            + & 0 & 1 & 2 & 3 & 4 \\
+            \hline
+            0 & 0 & 1 & 2 & 3 & 4 \\
+            1 & 1 & 2 & 3 & 4 & 0 \\
+            2 & 2 & 3 & 4 & 0 & 1 \\
+            3 & 3 & 4 & 0 & 1 & 2 \\
+            4 & 4 & 0 & 1 & 2 & 3
+        \end{tabular}
+    \end{center}
+    How can we prove this is a group? Well, it is \vocab{closed}. Addition is associative. Our identity element is zero. Now, we need to determine if the 
+    set has inverses. 
+    \begin{center}
+        \begin{tabular}{c|ccccc}
+        element & 0 & 1 & 2 & 3 & 4 \\ 
+        \hline
+        inverse & 0 & 4 & 3 & 2 & 1 \\ 
+        \end{tabular}
+    \end{center}
+    We have our axioms satisfied $\implies$ $G$ forms a group under $+_5$
+\end{example}
+\begin{definition}[Latin Square Principle]
+    A Latin Square is a $n \times n$ array/table filled with $n$ different symbols, each of which occur \emph{exactly once} in each 
+    row and column. A Cayley Table is said to satisfy the Latin Square Principle if each element of the group appears exactly once in each row and column of the 
+    respective Cayley Table.
+\end{definition}
+\begin{example}
+    Consider the group $G = \{0,1,2\}$ under $+_3$. The Cayley Table is:
+\begin{center}
+    \begin{tabular}{c|ccc}
+        + & 0 & 1 & 2 \\ 
+        \hline 
+        0 & 0 & 1 & 2 \\ 
+        1 & 1 & 2 & 0 \\ 
+        2 & 2 & 0 & 1 \\ 
+    \end{tabular}
+\end{center}
+Since each element of the group appears exactly once in each row and column, we can say that the Cayley Table satisifies the Latin Square Principle. \\ 
+\end{example}
+\newpage
+\subsection{Subgroups \& Lagrange's Theorem}
+If $H$ is a subset of the group $G$ and $H$ is also a group then it follows that $H$ is a \vocab{subgroup}
+of $G$. Notation wise it is $H \subseteq G$. There are \emph{two} types of subgroups to my knowledge which are \vocab{proper} and \vocab{trivial} subgroups. 
+The whole of $G$ is known as a \emph{non-proper subgroup}. The trivial subgroup of $G$ is $\{e\}$, 
+where $e$ is the identity element of $G$. \\ 
+Proper subgroups are all of the other subgroups of $G$. We should also know that if the operation on $G$ is 
+associative then the operation on $H$ is also associative. This leaves us with the conditions:
+\begin{itemize}
+    \item $H$ must have an identity element $e$.
+    \item $H$ must have inverses $\forall h \in  H$.
+    \item The inverse of each element of $H$ must also be in $H$.
+    \item $H$ must be closed under the operation of $G$. 
+\end{itemize}
+\begin{theorem}[Lagrange's Theorem]
+    If $G$ is a finite group and $H$ is a subgroup of $G$, then the order of $H$ divides the order of $G$. In other words, $\ord{H} \mid \ord{G}$. \\ 
+\end{theorem}
+This tells us that if $|G|$ is prime then the only subgroups of $G$ are the trivial subgroup and $G$ itself.
+\begin{example}
+Consider the group $G = \{1,2,3,4,5,6\}$ under multiplication modulo 7. What is the order of $G$ and any possible orders of subgroups of $G$? \\ 
+\begin{align*}
+\ord{G} &= 6  \\
+\text{Factors of 6} &= 1,2,3,6 \\   
+\end{align*}
+So the trivial subgroup is order $1$, non proper subgroup has the order of $6$. Therefore we have proper subgroups of order $2$ and $3$.
+\end{example}
+\newpage 
+\subsection{Group Generators}
+A generator of a group is an element which when applied $n$ times such that there exists an element $a^n =e$. Perhaps a good example would be the group
+$\left(\mathbb{Z}_5, +_5\right)$. The generator of this group is $1$, since $1 +_5 1 +_5 1 +_5 1 +_5 1 = 0$.
+We can write this as $\langle 1 \rangle = \left(\mathbb{Z}_5, +_5\right)$. \\
+A group is \vocab{cyclic} if each element of $G$ is of the form, $a^n$ such that $a \in G, n \in \mathbb{Z}$. \\ 
+For some generality, we can define what a generator of a group is. 
+\begin{definition}[Group Generators]
+    Let $(G, *)$ be a group. A set of \vocab{generators} of a group, S = $\{a_1, a_2, \cdots, a_n\}$, is a collection of elements of $G$. \\ 
+    \begin{align*}
+        G &= \left\{\prod_{i=1}^n a_{i}^{c_i}: c_i \in \mathbb{Z} \right\}\\
+          &= \left\{\sum_{i=1}^n a_i c_i : c_i \in \mathbb{Z} \right\}
+    \end{align*}
+\end{definition}
+We can notate these generators by using $\langle S \rangle$.  
+\begin{definition}[Properties of Cyclic Groups]
+    The group is commutative. \\ 
+    If the group is order $n$ then there exists an element $a$ for which $a^n = e$. Where $e$ is the identity element. \\
+    At least one member of the group must be order $n$. \\ 
+    If the order of $G$ is prime, then it follows that $G$ is cyclic.\\ 
+\end{definition}
+\newpage
+\section{Homomorphism \& Isomorphisms}
+Motivation for Homomorphisms: Say you had the groups $G$ and $H$, and you needed
+to preserve the \vocab{structure} of the group. Let the function be $\varphi : H \rightarrow G$. Take
+elements $a, b \in H$ (at this stage we will let $a * b = ab$). Find $ab$ and apply $\varphi$ to
+get $\varphi(ab)$. We can then apply $\varphi$ independently such that $\varphi(a)$ and $\varphi(b)$. If these
+elements were the same then $\varphi$ would preserve the structure of the group(s).
+\begin{definition}
+    Let $(G,*_g)$ and $(H,*_h)$ be groups. A function $\varphi: H \rightarrow G$ is a \vocab{group homomorphism} if $\forall a, b \in H$
+    \[ \varphi(a*_h b) = \varphi(a) *_g \varphi(b) \]
+\end{definition}
+\begin{proposition}
+    Properties of Homomorphisms:
+    $\varphi: H \rightarrow G$
+    \begin{itemize}
+        \item $\varphi(e_h) = e_g$
+        \item $\varphi(a^{-1}) = (\varphi(a))^{-1} \quad \forall a \in H$
+        \item If $\psi: G \rightarrow K$ is a another homomorphism, then $\psi \circ \varphi: H \rightarrow K$
+        is also a homomorphism. 
+    \end{itemize}
+\end{proposition}
+\begin{proof}[Proof of $\varphi(e_h) = e_g$]
+    \begin{align*}
+        e_h *_h e_h, \varphi(e_h * e_h) &= \varphi(e_h) *_g \varphi(e_h) \\ 
+        &= \varphi(e_h) \\ 
+        \varphi(e_h *_h e_h) &= \varphi(e_h) *_g e_g \\ 
+        \text{By Cancellation Law} \\ 
+        \varphi(e_h) &= e_g \\ 
+    \end{align*}
+\end{proof}
+\begin{proof}[$\varphi(a^{-1}) = (\varphi(a))^{-1}, \forall a \in H$]
+    \begin{align*}
+        a *_h a^{-1} &= e_h \\
+        \varphi(a *_h a^{-1}) &= \varphi(e_h) \\
+        \varphi(a) *_g \varphi(a^{-1}) &= e_g \\
+        \varphi(a^{-1}) &= (\varphi(a))^{-1} \\ 
+    \end{align*}
+\end{proof}
+\section*{Isomorphisms}
+\begin{definition}[Isomorphism]
+    If a function $\varphi: H \rightarrow G$ is \vocab{bijective} and $\varphi$ is also a homomorphism $H \rightarrow G$. 
+    It is called an isomorphism. We can say that two groups are isomorphic, $H \cong G$.
+\end{definition}
+Note on Bijections: \\ 
+A function $\varphi : A \rightarrow B$ is bijective if and only if there is a function $phi: B \rightarrow A$ (Inverse of $\varphi$), 
+such that each composition (namely, $\varphi \circ \phi, \phi \circ \varphi$) produces an identity function and is injective (1 to 1).
+\end{document}
