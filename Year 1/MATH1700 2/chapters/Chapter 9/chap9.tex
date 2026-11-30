@@ -1,0 +1,22 @@
+\documentclass[../prob.tex]{subfiles}
+\begin{document}
+\chapter{Binomial and Geometric Distribution}
+\section{Binomial Distribution}
+\begin{definition}
+    Say that the discrete random variables, $X$ and $Y$ have the same 
+    \emph{distribution} if:
+    \begin{itemize}
+        \item $\rges(X) = \rges(Y)$
+        \item $p_{X}(x) = p_{Y}(y), \forall x \in \rges(x)$
+    \end{itemize}
+\end{definition}
+\begin{example}[Bernoulli Distribution]
+    Say $X \sim \ \text{Bern}(p)$ if $X$ is a random variable for which $\rges(X) = \{0,1\}$ 
+    and $p_{X}(0) = 1 - p$ and $p_{X}(1) = p$
+\end{example}
+Suppose we perform $n$ independent Bernoulli trials with probability of success $p$, our sample space 
+will look like:
+\[ \Omega = \{a_1\ldots a_n : a_i \in \{F,S\}\} \]
+So let $n = 5$, our sample space will look like:
+\[\Omega_5 = \{FFFFF, FFFFS, FFFSS, \ldots, SSSSS\}\]
+\end{document}

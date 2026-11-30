@@ -1,0 +1,55 @@
+\documentclass[../prob.tex]{subfiles}
+\begin{document}
+\chapter{Discrete Random Variables}
+\section{Random Variables}
+\begin{definition}
+    Let $\Omega$ be a sample space. Then a random variable $(X)$ (r.v.) is a function $X: \Omega \rightarrow 
+    \R$, i.e. for every $\omega \in \Omega$, it associates a real number $X(\omega)$ to it.
+\end{definition}
+Let $X$ be the random variable corresponding to the sum of two dice. For $\omega = (a_1, a_2) \in \Omega$. Then 
+$X(\omega) = a_1 + a_2$. E.g. $X((1,6)) = 1 + 6 = 7$. \\ 
+Suppose $A \subseteq \R$, then the event $X \in A \coloneqq \{\omega \in \Omega: X(\omega) \in A\}$ \\ 
+\begin{align*}
+    (X \leq 5) &= \{\omega \in \Omega: X(\omega) \in A \} \\ 
+    &= \{\omega = (a_1, a_2): a_1, a_2 \in \{1,2,\ldots,6\}, a_1 + a_2 \leq 5 \} \\
+    &= \{(1,4), (2,3),(3,2),(4,1)\}
+    \\ 
+    (X = 7) &= \{\omega \in \Omega: X(\omega) = 7\} \\ 
+    &= \{\omega = a_1 + a_2: a_1, a_2 \in \{1,2,\ldots, 6\} \ \text{and} \ a_1 + a_2 = 7 \}\\
+    &= \{(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)\}
+\end{align*}
+\begin{definition}
+    The set of values that a random variable can take is called the \emph{range} \\ 
+    \[ \rges\left(x\right) = \{X(\omega): \omega \in \Omega\}\]
+\end{definition}
+\begin{itemize}
+        \item Discrete R.V. 
+        \begin{itemize}
+            \item Either finite or \emph{countably} infinite
+            \item 'Count Data'
+        \end{itemize}
+        \item Continuous R.V.
+        \begin{itemize}
+            \item Has a range that is continuous such as $\R$ or the interval $\left(0,1\right]$
+            \item 'Measurement Data' 
+        \end{itemize}
+    \end{itemize}
+\newpage
+\section{Probability Mass Function}
+Suppose $(\Omega, \qq)$ is a probability space and $X$ is a discrete random variable. Then, for any $A \subseteq \rges(X), (X \in A)$ 
+is an event, so it has a probability. 
+\begin{align*}
+    \qq(X \in A) &= \qq\left(\{\omega \in \Omega: X(\omega) \in A\}\right) \\ 
+    &= \qq\left(\bigcup_{x \in A} \{\omega \in \Omega: X(\omega) = x\}\right) \\ 
+    \intertext{Then by Axiom 3,} 
+    &= \sum_{x \in A} \underbrace{\qq\left(\{\omega \in \Omega: X(\omega) = x\}\right)}_{p_{X}(x)}
+\end{align*}
+Where $p_X(x)$ is the \emph{probability mass function}. \\ 
+\begin{definition}
+    Let $X$ be a discrete r.v., then the probability mass function (PMF) is a function $p_X: \rges(X) \rightarrow \R$ given by:
+    \begin{align*}
+    p_{X}(x) &= \qq(X=x) \\ 
+    &= \qq(\{\omega \in \Omega: X(\omega) = x\}) \\ 
+    \end{align*}
+\end{definition}
+\end{document}

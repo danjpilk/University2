@@ -1,0 +1,18 @@
+\hypersetup {linkcolor=black}
+\contentsline {chapter}{\numberline {1}Sample Spaces and Events}{2}{chapter.1}%
+\contentsline {chapter}{\numberline {2}The Rules of Probability}{3}{chapter.2}%
+\contentsline {chapter}{\numberline {3}Classical Probability 1}{4}{chapter.3}%
+\contentsline {chapter}{\numberline {4}Classical Probability 2}{5}{chapter.4}%
+\contentsline {chapter}{\numberline {5}Independence and Conditional Probability}{6}{chapter.5}%
+\contentsline {chapter}{\numberline {6}Two Theorems on Conditional Probability}{7}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Law of Total Probability}{7}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Bayes' Theorem}{8}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Diagnostic Testing}{9}{section.6.3}%
+\contentsline {chapter}{\numberline {7}Discrete Random Variables}{10}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Random Variables}{10}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Probability Mass Function}{11}{section.7.2}%
+\contentsline {chapter}{\numberline {8}Expectation and Variance}{12}{chapter.8}%
+\contentsline {chapter}{\numberline {9}Binomial and Geometric Distribution}{13}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Binomial Distribution}{13}{section.9.1}%
+\contentsline {chapter}{\numberline {10}Expectation and Covariance}{14}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Expectation of Sums \& Products}{14}{section.10.1}%

@@ -1,0 +1,115 @@
+% --- Core Mathematics Packages ---
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{amscd}
+\usepackage{mathtools} % For advanced formatting (e.g., \coloneqq for :=)
+
+\usepackage{fancyhdr}
+\setlength{\headheight}{13.59999pt}
+\addtolength{\topmargin}{-1.59999pt}
+
+% --- Typography and Page Layout ---
+%\usepackage[margin=1in]{geometry}
+
+% uncheck below for slightly wider margins
+%\usepackage[a4paper, top=1in, bottom=1in, left=1.4in, right=1.4in]{geometry}
+
+\usepackage{microtype} % Improves text justification and spacing
+%\usepackage{xcolor}    % Required for coloring links
+\usepackage[usenames,svgnames,dvipsnames,table]{xcolor}
+\usepackage{hyperref}  % Makes the table of contents and cross-references clickable
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Mathematics Notes},
+}
+\addtocontents{toc}{\protect\hypersetup{linkcolor=black}}
+
+
+
+\usepackage{nameref} % Readable theorem referencing
+
+\usepackage{subfiles}
+\usepackage{framed}
+\definecolor{shadecolor}{gray}{0.92}
+
+% --- TikZ ---
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usetikzlibrary{decorations.pathreplacing,calligraphy}
+\usetikzlibrary{positioning}
+
+
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\definecolor{mred}{rgb}{0.5,0,0}
+
+
+% --- Theorem Environments ---
+% This links the numbering of theorems, lemmas, and definitions together.
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}[definition]{Example}
+
+\theoremstyle{plain}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{corollary}[definition]{Corollary}
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{claim}[definition]{Claim}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark} % The asterisk removes numbering for remarks
+
+
+\newtheorem{exercise}{Exercise}[chapter]
+\newtheorem*{exercise*}{Exercise}  % unnumbered, for one-off inline prompts
+
+
+% --- Custom Shortcuts (Macros) ---
+% Blackboard bold letters for standard sets
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\qq}{\mathbb{P}}
+\newcommand{\seq}[1]{\left(#1\right)}
+
+\DeclareMathOperator{\Span}{Span}
+\DeclareMathOperator{\Null}{Null}
+\DeclareMathOperator{\RS}{RS}
+\DeclareMathOperator{\CS}{CS}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\nullity}{nullity}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\rges}{Range}
+
+% Roman d for integrals
+\letcs\originald{\encodingdefault\string\d}
+\DeclareRobustCommand*{\d}[1]{\ifmmode\mathop{}\!\mathrm{d} #1\else\expandafter\originald #1\fi}
+% Derivative, optional order argument
+\newcommand{\deriv}[3][\relax]{
+  \ifstrempty{#1}{
+    \frac{\mathrm{d} #2}{\mathrm{d} #3}
+  }{
+    \frac{\mathrm{d}^{#1} #2}{\mathrm{d} #3^{#1}}
+  }
+}
+% Partial Derivative, optional order argument
+\newcommand{\pderiv}[3][]{
+  \ifstrempty{#1}{
+    \frac{\partial #2}{\partial #3}
+  }{
+    \frac{\partial^{#1} #2}{\partial #3^{#1}}
+  }
+}
+
+% Permutation cycle notation, see https://tex.stackexchange.com/questions/135868/permutation-cycle-notation
+\newcommand\cycle[2][~~]{
+  \setsepchar{ }
+  \readlist\thecycle{#2}
+  (\foreachitem\i\in\thecycle{\ifnum\icnt=1\else#1\fi\i})
+}

@@ -1,0 +1,37 @@
+%%% TITLE PAGE
+\ifx\nauthor\undefined
+  \def\nauthor{}
+\fi
+
+\author{Based on lectures by \nlecturer \\ \small Notes taken by \nauthor}
+
+\date{
+  \nterm\ \nyear \\
+  \small Compiled on \today
+  \endgraf
+  \bigskip
+  \parbox{0.9\textwidth}{\centering
+    These notes are not official and do not represent
+    the content of lectures or classes. Be mindful of any mistakes or omissions
+    if using these notes for self-study or revision.
+    Any and all errors are my own.
+  }
+  \endgraf
+  \medskip
+}
+
+\title{\nmodule}
+
+\AtBeginDocument{
+  \hypersetup{
+    pdfauthor={\nauthor},
+    pdftitle={\nmodule},
+  }
+}
+
+%%% HEADERS
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nmodule}
+\fancyhead[R]{\small\nauthor}
+\fancyfoot[C]{\thepage}

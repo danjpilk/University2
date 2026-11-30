@@ -1,0 +1,116 @@
+\documentclass{article}
+\usepackage[noindent, 
+fancytheorems, 
+fancyproofs, nokoma]{mxr}
+\usepackage{graphicx}
+\graphicspath{{./images/}}
+\usepackage{physics}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\AtBeginDocument{\RenewCommandCopy\qty\SI}
+\newcommand{\veca}[1]{\mathbf{#1}}
+\DeclareMathOperator{\arsinh}{arsinh}
+\title{MATH1700 - Probability and Statistics}
+\author{mxr}
+\date{\today}
+\begin{document}
+\maketitle
+\section{Sample Spaces and Events}
+\subsection{What is Probability?}
+Probability is the study of randomness, we learn to use mathematics to quantify 
+uncertainty. We can use probability to make predictions and solve 
+real world problems in situations involving chance. 
+\subsubsection{Different Interpretations}
+\begin{itemize}
+    \item Subjective (Bayesian) Probability - Express a person's degree of belief 
+    that the event will occur. This is based on their own judgement, and given the evidence 
+    they have observed. This is too vague to be used mathematically. 
+    \item Classical (Enumerate) Probability - If there are a finite number of equally 
+    likely outcomes, the probability of an event corresponds to the proportion of outcomes 
+    for which the event occurs. This is too simple for our liking, however we still will use it.
+    \item Frequentist Probability - Repeat an experiment a very large numbers of times. 
+    The probability of the event is approximately the proportion of experiments in which 
+    the event occurs. 
+    \item Mathematical Probability - Start with a list of \emph{axioms} that a probability should
+    satisfy. Use mathematics to deduce what properties follow from these axioms. This gives us 
+    a \emph{framework} for probability; the previous three viewpoints fit into this framework.
+\end{itemize}
+\newpage 
+\subsection{Sample Spaces and Events}
+Probability theory will give a formal mathematical definition of the probability of an event. 
+To do this we must use set theory to define a \emph{sample space} $(\Omega)$, which is the set 
+of all possible outcomes of an experiment. A \emph{sample outcome} is an element 
+of the sample space, namely $\omega \in \Omega$. This letters used are capital omega for the 
+sample space and lowercase omega for the sample outcome. An \emph{event} is a subset of the 
+sample space, namely $A \subseteq \Omega$. Which is a set of sample outcomes or a subset of the sample 
+space as mentioned before. \\ 
+To summarise,
+\begin{itemize}
+    \item Sample Space $(\Omega)$ - The set of all possible outcomes of an experiment.
+    \item Sample Outcome $(\omega)$ - An element of the sample space, representing \emph{one} of the possible 
+    outcomes of the experiment. Written as $\omega \in \Omega$.
+    \item Event $(A \subseteq \Omega)$ - A subset of the sample space or a set of sample outcomes.
+\end{itemize}
+\begin{example}
+    Suppose we toss a fair coin. The sample space is $\Omega =\{H,T\}$, where $H$ is the 
+    outcome of the coin landing on heads and $T$ is the outcome of the coin landing on tails. 
+    The \emph{event} of the coin landing on heads is $\{H\}$. 
+\end{example}
+\begin{example}
+    Suppose we wish to count the number of students at a given University who skip their lectures, reasonably this set 
+    is countably infinite since it will be a positive integer amount, so we can let our sample space, $\Omega$ be equal to 
+    the set of positive integers, $\mathbb{Z}^+$. The event that less than $100$ students skip their lectures is the set 
+    $\{1,2, \cdots, 99\}$.
+\end{example}
+\begin{example}
+    Suppose we want a computer to 'randomly' select a number between $0$ and $1$. The sample space is the interval on 
+    the reals ($\mathbb{R}$), $\Omega = [0,1]$. The event 'less than $\frac{1}{2}$' is the interval $[0, \frac{1}{2})$.
+\end{example}
+Hopefully, this examples have illustrated that our sample space can be finite, countably infinite (we can reasonably 'count' all the integers) or uncountably infinite. 
+For any $\Omega$, two special events exist, there's $\Omega$ itself, which is the event that \emph{something} 
+happens, denoted by $\Omega \subseteq \Omega$ and the empty set $\emptyset $, which is the event that \emph{nothing} happens, denoted by $\emptyset \subseteq \Omega$ Now, if we start 
+thinking about probability, using common sense we can deduce that $\mathbb{P}(\Omega) = 1$ and $\mathbb{P}(\emptyset) = 0$. 
+The first one is an axiom of probability whereas the second is deduced from the axioms.
+\newpage 
+\section{Rules of Probability}
+\subsection*{Intro}
+Probability is a \emph{measure} of chance and why do we need an axiomatic approach to probability? \\ 
+This is because people sometimes struggle to agree on what is probability and what isn't, so to solve that, mathematicians 
+came up with the three axioms of probability that $\mathbb{P}$ satisfies which people agreed on universally. 
+To illustrate the confusion, what does the 'size' of a room
+mean, some may say 'volume' of the room, some may say 'capacity' and some may say 'area'. So we will denote 
+the size of a room by $\text{Size}(L)$, since it's a room, the size must be greater than or equal to zero, $\text{Size}(L) \geq 0$ for all rooms $L$. \\ 
+If we were to calculate the size of the rooms in a building, you could write that as $\text{Size}(L_1 \cup L_2 \cup \cdots \cup L_n) = \text{Size}(L_1) + \text{Size}(L_2) 
++ \cdots + \text{Size}(L_n)$ as long as $L_j \cap L_k = \emptyset$ for all $j \neq k$.
+\subsection{Axioms of Probability}
+\begin{axiom}[Axioms of Probability]
+Let $\Omega$ be a sample space. A \emph{probability measure} on $\Omega$ is a function that assigns each event $A \subset \Omega$ a real number $\mathbb{P}(A)$ called 
+the \emph{probability} of A that satisfies the following axioms:
+\begin{itemize}
+    \item $\mathbb{P}(A) \geq 0$ for all events $A \subset \Omega$
+    \item $\mathbb{P}(\Omega) = 1$
+    \item If $A_1, A_2, \cdots$ is a finite or infinite sequence of \emph{disjoint} events then 
+    $\mathbb{P}(A_1 \cup A_2 \cup \cdots) = \mathbb{P}(A_1) + \mathbb{P}(A_2) + \cdots$
+\end{itemize}
+The space $\Omega$ together with the probability measure $\mathbb{P}$ is called a \emph{probability space} 
+denoted by $(\Omega, \mathbb{P})$
+\end{axiom}
+\subsection{Properties of Probabilities}
+\begin{theorem}
+    Let $(\Omega, \mathbb{P})$ be a probability space then, 
+    \begin{itemize}
+        \item $\mathbb{P}(\emptyset) = 0$
+        \item $\mathbb{P}(A^{c}) = 1 - \mathbb{P}(A)$ for all events $A \subseteq \Omega$
+        \item For every event $A,B$ with $B \subseteq A$, $\mathbb{P}(B) \leq \mathbb{P}(A)$
+        \item $\mathbb{P}(A) \leq 1$ for all $A \subseteq \Omega$
+    \end{itemize}
+\end{theorem}
+\begin{proof}
+\begin{itemize}
+    \item[1)]
+    \item[2)]
+    \item[3)] 
+    \item[4)]   
+\end{itemize}
+\end{proof}
+\end{document}

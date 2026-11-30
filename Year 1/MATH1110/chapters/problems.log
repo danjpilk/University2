@@ -1,0 +1,39 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.29)  19 NOV 2026 18:00
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"e:/University/TeXed Lecture Notes/Year 1/MATH1110/chapters/problems.tex"
+(e:/University/TeXed Lecture Notes/Year 1/MATH1110/chapters/problems.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+(e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls
+Document Class: subfiles 2020/11/14 v2.2 Multi-file projects (class)
+Preamble taken from file `../prob.tex'
+(e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty
+Package: import 2020/04/01  v 6.2
+)
+
+! LaTeX Error: File `../prob.tex' not found.
+
+Type X to quit or <RETURN> to proceed,
+or enter new name. (Default extension: tex)
+
+Enter file name: 
+e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls:45: Emergency stop.
+<read *> 
+         
+l.45 \input{\preamble@file}
+                           ^^M
+*** (cannot \read from terminal in nonstop modes)
+
+ 
+Here is how much of TeX's memory you used:
+ 75 strings out of 468183
+ 1819 string characters out of 5430427
+ 438370 words of memory out of 5000000
+ 29370 multiletter control sequences out of 15000+600000
+ 628489 words of font info for 40 fonts, out of 8000000 for 9000
+ 430 hyphenation exceptions out of 8191
+ 42i,0n,55p,223b,18s stack positions out of 10000i,1000n,20000p,200000b,200000s
+e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls:45:  ==> Fatal error occurred, no output PDF file produced!

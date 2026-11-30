@@ -1,0 +1,205 @@
+\documentclass[../prob.tex]{subfiles}
+\begin{document}
+\chapter{Problem Sheets}
+\section{Problem Sheet 1}
+\section{Problem Sheet 2}
+\textit{Questions.} \\ 
+\begin{enumerate}
+    \item 
+Prove from first principles (that is, give an $\epsilon-N$ proof) that the following sequences converge. 
+Hint: your first job is to figure out, informally, what the limit is in each case.
+\begin{align*}
+  a_n &= \frac{n + 1}{n + 2}, & b_n &= \frac{5n}{4n^2 - 3}, \\[1ex]
+  c_n &= \begin{cases} 
+    400/n & n \text{ odd} \\ 
+    -1/(400n^2) & n \text{ even} 
+  \end{cases}, & 
+  d_n &= \begin{cases} 
+    n/(1 + n^2) & 1 \le n \le 900 \\ 
+    7 & n \ge 901 
+  \end{cases}.
+\end{align*}
+  \item 
+  \begin{enumerate}
+    \item Suppose that $a_n \to 2$. Prove from first principles (i.e.\ give a direct $\varepsilon-N$ proof) that $a_n^2 \to 4$.
+    \item Suppose that $a_n^2 \to 4$. Does this imply that $a_n \to 2$? Give a proof or counter example.
+    \item Let $a_n^2 \to 4$. Prove from first principles (i.e.\ give a direct $\varepsilon-N$ proof) that $|a_n| \to 2$.
+  \end{enumerate}
+
+  \item Suppose that $(a_n)_{n \in \mathbb{Z}^+}$ is a sequence which 
+  converges to an unknown limit $L$ with the property that $K \le a_n \le M$ 
+  for all $n \in \mathbb{Z}^+$. Show that $K \le L \le M$.
+   Hint: Try a proof by contradiction to show that if either $L > M$ or $L < K$ 
+   then the hypotheses on $a_n$ cannot hold for all $n$.
+\end{enumerate}
+\newpage
+\textit{Solution:} \\ 
+\begin{enumerate}
+    \item
+    \begin{enumerate}
+    \item Informally, the limit will converge to $1$ by manipulating the expression:
+    \begin{align*}
+        a_n &= \frac{n+1}{n+2} \\ 
+        &= \frac{n+1+1-1}{n+2} \\ 
+        &= 1 - \frac{1}{n+2} \\ 
+        a_n &\rightarrow 1 \\ 
+        L &= 1
+    \end{align*}
+    The limit is 1. \\
+    Claim: $a_n \rightarrow 1$ \\ 
+    Suppose $\epsilon > 0$ is given, so by the definition of convergence, if $a_n \rightarrow 1$ as claimed, for each
+    $\epsilon > 0$  there exists some positive integer $N$ such that for all $n \geq N$, $\left\|a_n - L\right\| < \epsilon$.
+    \begin{align*} 
+        \left| a_n - L\right| &< \epsilon \\
+        \left| a_n -1 \right| &< \epsilon \\ 
+        \left| \frac{n+1}{n+2} - \frac{n+2}{n+2}\right| &< \epsilon \\ 
+        \left| \frac{-1}{n+2}\right| &< \epsilon
+    \end{align*}
+    Since $\frac{1}{\epsilon}$ is a real number, by the Archimedian property of $\R$, there will be a positive integer $N$ such that 
+    $N > \frac{1}{\epsilon}$. 
+    \begin{align*}
+        \intertext{Using the property of the modulus function:}
+        \left|\frac{-1}{n+2}\right| &= \frac{1}{n+2} \\ 
+        \intertext{Since $\frac{1}{n+2}$ is always less than $\frac{1}{n}$ since $n$ will be a large positive integer,}
+        \frac{1}{n+2} &< \frac{1}{n} < \epsilon
+    \end{align*}
+    Now, using the Archimedian property that we got earlier, and since $n \geq N$, $\frac{1}{N} \geq \frac{1}{n}$ and 
+    $\frac{1}{N} < \epsilon$ so:
+    \begin{align*}
+        \frac{1}{n} &< \frac{1}{N} < \epsilon
+    \end{align*}
+    Hence $a_n \rightarrow 1$ from first principles. 
+    
+    \item 
+    \begin{align*}
+        b_n &= \frac{5n}{4n^3 - 3}\\ 
+        b_n &= \frac{\frac{5}{n}}{4 - \frac{3}{n^2}} \\ 
+        b_n &\rightarrow 0
+    \end{align*}
+    The limit is $0$. \\ 
+    Claim: $b_n \rightarrow 0$ \\ 
+    Suppose $\epsilon > 0$ is given, so by the definition of convergence, if $b_n \rightarrow 0$ as claimed, for each
+    $\epsilon > 0$  there exists some positive integer $N$ such that for all $n \geq N$, $\left\|b_n - L\right\| < \epsilon$.
+    \begin{align*}
+        \left|b_n\right| &< \epsilon \\ 
+        \left|\frac{5n}{4n^2 - 3}\right| &< \epsilon \\
+    \end{align*}
+    Now, we can 'estimate' badly, 
+    \[\frac{5n}{4n^2 - 3} = \frac{5n}{\underbrace{\left(3n^2 -3 \right)}_{Positive} + \underbrace{n^2}_{Positive}}\]
+    Since $3n^2 - 3$ is positive for large $n$, it will only increase the denominator which decreases the overall value, so:
+    \[\frac{5n}{4n^2 - 3} < \frac{5n}{n^2} \leq \frac{5}{n}\]
+    Now consider $\frac{5}{\epsilon}$, since it's a real number, by the Archimedian property of $\R$,
+    there will be an $N$ in $\mathbb{Z}$ such that $N > \frac{5}{\epsilon}$. Since $n \geq N, \frac{1}{N} \geq \frac{1}{n}$ and 
+    subsequently:
+    \[ \frac{5}{N} \geq \frac{5}{n} \] 
+    and since: $\frac{5}{N} < \epsilon$ so,
+    \[ \left|b_n\right| = \frac{5n}{4n^2 - 3} \leq \frac{5}{n} \leq \frac{5}{N} < \epsilon\]
+    So $b_n \rightarrow 0$ from first principles. 
+    \newpage 
+    \item 
+    Since $c_n$ is defined as:
+    \[ c_n = \begin{cases}
+        \frac{400}{n} & n \ \text{odd} \\ 
+        -\frac{1}{400n^2} & n \ \text{even}
+    \end{cases} \]
+    We can clearly see that since we know $\frac{1}{n^p}, p \in \mathbb{Z}^+$ converges to $0$, (I believe we proved this by induction), then both cases 
+    will converge to $0$. \\ 
+    Claim: $c_n \rightarrow 0$ \\ 
+    Suppose $\epsilon > 0$ is given.
+    Case: $n$ odd \\ 
+    \begin{align*}
+        \left| \frac{400}{n}\right| &< \epsilon \\ 
+        \frac{400}{n} &< \epsilon \\ 
+        n &> \epsilon 
+    \end{align*}
+    Case: $n$ even \\ 
+    \begin{align*}
+        \left| -\frac{1}{400n^2}\right| &= \frac{1}{400n^2} \\ 
+        \frac{1}{400n^2} \leq \frac{1}{400n} &< \epsilon \\ 
+        n &> \frac{1}{400\epsilon}
+    \end{align*}
+    $c_n \rightarrow 0$ if for each $\epsilon > 0, \exists N \in \Z^+$ such that for all $n \geq N$, $\left| c_n\right| \leq \epsilon$. Since $n > \frac{400}{\epsilon}, n > \frac{1}{400\epsilon}$ then 
+    $n > \frac{400}{e} > \frac{1}{400\epsilon}$ for all $\epsilon$. Let $N = \max\{\frac{400}{\epsilon, \frac{1}{400\epsilon}}\}$, then by the Archimedian property of $\R$, there will be an integer $n$ such that $n \geq N$ for all $\epsilon > 0$. 
+    So $n > \max{\frac{400}{\epsilon}, \frac{1}{400\epsilon}}$ then $c_n \rightarrow 0$.
+    \newpage 
+    \item 
+    Since $d_n$ is defined as:
+    \[ d_n = \begin{cases}
+        \frac{n}{1+n^2} & 1 \leq n \leq 900 \\ 
+        7 & n \geq 901 
+    \end{cases} \]
+    We can clearly see as $n$ grows, $d_n$ will tend to $\frac{900}{81001}$ and then $7$. \\ 
+    Claim: $d_n \rightarrow 7$ \\ 
+    Suppose $\epsilon > 0$ is given. 
+    Define $e_n$ as $e_n = d_{n + 900}$ 
+    \begin{lemma}[Tail Lemma]
+        Let $(a_n)$ be a sequence and let $m \in \Z^+$ and define $b_n = a_{n+m}$. Then if $b_n \rightarrow L$ then 
+        $a_n \rightarrow L$. 
+    \end{lemma}
+    Since $e_n = 7$ for all $n$, by the definition of convergence, if $d_n \rightarrow 7$ then for each $\epsilon > 0$ there is a $N \in \Z^+$ such that for all $n \geq N$, 
+    $\left|d_n - 7 \right| < \epsilon$. Since we need to prove that $e_n$ converges and $e_n$ is constant, 
+    \begin{align*}
+        \left|e_n - 7 \right| &< \epsilon \\ 
+        \left|7-7\right| &< \epsilon \\ 
+        0 &< \epsilon
+    \end{align*}
+    Since $\epsilon > 0$ is true, then $e_n \rightarrow 7$, and since $e_n$ is the \emph{tail} of $d_n$ then $d_n \rightarrow 7$ as claimed.
+\end{enumerate}
+\item 
+\begin{enumerate}
+    \item Given $a_n \rightarrow 2$, prove $a_n^2 \rightarrow 4$. We can recognise that through the algebra of limits, that if $a_n \rightarrow A$ and $b_n \rightarrow B$ then 
+    $a_n b_n \rightarrow AB$. Since in this case, $A = 2$ and $b_n = a_n$, we can claim that $a_n^2 \rightarrow 4$. \\ 
+    Claim: $a_n^2 \rightarrow 4$ \\ 
+    Suppose $\epsilon, \epsilon' > 0$ be given
+    Since we know $(a_n)$ converges, then $\left|a_n - 2\right| < \epsilon'$ and let $\epsilon' = \frac{\epsilon}{\left|a_n\right| + 2}$ (In order to obtain this, I did the proof roughly and saw what $\epsilon'$ needed to be to get the $< \epsilon$). 
+    \begin{align*}
+        \left|a_n^2 - 4\right| &< \epsilon \\ 
+        \left|a_n a_n - 2a_n + 2a_n - 4\right| &< \epsilon \\ 
+        \intertext{By the Triangle Inequality}
+        \left|a_n \left(a_n - 2\right) + 2(a_n - 2)\right| &\leq \left|a_n\right| \left|a_n - 2\right| + 2 \left|a_n - 2 \right| \\
+        \intertext{Since $\left|a_n - 2\right| < \epsilon$} 
+        \left|a_n\right| \left|a_n - 2\right| + 2 \left|a_n - 2 \right| &< \epsilon' |a_n| + 2\epsilon' \\ 
+        &< \epsilon' \left(|a_n| + 2\right) \\ 
+        \left|a_n^2 - 4\right| &< \epsilon 
+    \end{align*}
+    So $a_n^2 \rightarrow 4$ as claimed. 
+    \item 
+    If $a_n \rightarrow -2$ then $a_n^2 \rightarrow 4$ by the Algebra of Limits, namely $a_nb_n \rightarrow AB$ if $a_n \rightarrow A, b_n  \rightarrow B$.
+    Since $A = B = -2$, then $AB = 4$ so $a_n^2 \rightarrow 4$ but this does not imply that $a_n \rightarrow 2$
+    \item 
+    If $a_n^2 \rightarrow 4$ then $\left|a_n\right| \rightarrow 2$. \\ 
+    We need to find $N$ such that for each $\epsilon$ there exists a $N \in \Z^+$ such that for all $n \geq N$ by the Archimedian Property of $\R$, $\left|\left|a_n\right| - 2\right| < \epsilon$. 
+    Consider that $\left|a_n^2 - 4\right| < 2 \epsilon$, then:
+    \begin{align*}
+        \left|\left|a_n\right| -2 \right| \times \frac{\left|\left|a_n\right| + 2\right|}{\left|\left|a_n\right| + 2\right|} &= \frac{\left|a_n^2 - 4\right|}{|a_n| + 2} \\ 
+    \end{align*}
+    Since $|a_n| \geq 0$, then $\frac{1}{|a_n| + 2} \leq \frac{1}{2}$ so:
+    \[ \frac{\left|a_n^2 - 4\right|}{\left|\left|a_n\right| + 2\right|} \leq \frac{\left|a_n^2 - 4\right|}{2} < \frac{2\epsilon}{2} < \epsilon \]
+    So:
+    \[ \left||a_n| - 2\right| < \epsilon \]
+    By the definition of convergence, $|a_n| \rightarrow 2$. 
+\end{enumerate}
+\item 
+We know that for each $\epsilon' > 0, \exists N \in \Z^+$ such that for all $n \geq N$, $\left|a_n - L\right| < \epsilon'$. \\ 
+Assume $a_n \rightarrow L$ but $L \not \in \left[K,M\right]$ so assume that $L > M$. Suppose $\epsilon' = L - M > 0$ is given. Then, using that $a_n \rightarrow L$:
+\begin{align*}
+    \left|a_n - L \right| &< \epsilon' \\ 
+    \left|a_n - L \right| &< L - M \\ 
+    - L + M < a_n - L &< L - M \\ 
+    M < a_n &< 2L - M 
+\end{align*}
+But $a_n$ is bounded above by $M$ so this cannot be the case, so $L \not > M$ \\ 
+Now consider the case $L < K$ \\ 
+Assume that $a_n \rightarrow L$ but $L < K$, so we know that for each $\epsilon_k > 0, \exists N \in \Z^+$ such that for all $n \geq N, \left|a_n - L \right| < \epsilon_k$ \\ 
+Suppose $\epsilon_k = K - L > 0$ is given. Then: 
+\begin{align*}
+    \left|a_n - L\right| &< \epsilon_k \\ 
+    \left|a_n - L\right| &< K - L \\ 
+    -K + L < a_n - L &< K - L \\ 
+    -K + 2L < a_n &< K \\ 
+\end{align*}
+But $a_n$ is bounded below by $K$, so this cannot be the case, so $L \not < K$. \\ 
+Since $L \not > M$ and $L \not < K$, then $K \leq L \leq M$ for all $n \in \Z^+$ as required. 
+
+\end{enumerate}
+\end{document}

@@ -1,0 +1,101 @@
+\documentclass[../prob.tex]{subfiles}
+\begin{document}
+\chapter{Two Theorems on Conditional Probability}
+\section{Law of Total Probability}
+\begin{example}
+    My friend has 3 dice: D4, D6 and D10. So they have 4,6 and 10 sides respectively. They pick one 
+    at random and rolls it, what is $\qq$(rolling a 5)?
+    Let $D_4, D_6, D_{10}$ be the event of picking the respective sided die. Then, 
+    \begin{align*}
+        \qq(\text{roll a} \ 5 \ | \ D_4) &= 0 \\
+        \qq(\text{roll a} \ 5 \ | \ D_6) &= \frac{1}{6} \\
+        \qq(\text{roll a}\ 5 \ | \ D_{10}) &= \frac{1}{10} \\ 
+    \end{align*}
+\end{example}
+\begin{definition}
+    A set of events, $A_1, A_2, \cdots, A_n$ are said to be a \emph{partition} of the sample space 
+    ,$\Omega$, if:
+    \begin{itemize}
+        \item If they are disjoint, i.e. $A_i \cap A_j = \emptyset, \forall i \neq j$
+        \item They cover the sample space, i.e. $A_1 \cup A_2 \cup \cdots \cup A_n = \Omega$
+    \end{itemize}
+\end{definition}
+\begin{theorem}[Law of Total Probability]
+    Let $A_1, A_2, \ldots, A_n$ be a partition on $\Omega$ and $B$ be another event. Then:
+    \begin{align*}
+        \qq(B) &= \qq(A_1)\qq(B|A_1) + \qq(A_2)\qq(B|A_2) + \cdots + \qq(A_n)\qq(B|A_n) \\
+         &= \sum_{i=1}^{n} \qq(A_i) \qq(B|A_i)
+    \end{align*}
+\end{theorem}
+\newpage
+\begin{proof}
+    \begin{align*}
+        B &= B \cap \Omega \\
+        &= B \cap \left(A_1 \cup A_2 \cup \cdots \cup A_n \right) \\
+        &= \left(B \cap A_1\right) \cup \left(B \cap A_2\right) \cup \cdots \cup \left(B \cap A_n\right) \\
+    \end{align*}
+    Since $A_1, A_2, \ldots, A_n$ are disjoint, so are $(B \cap A_1), (B \cap A_2), \ldots, (B \cap A_n)$. So by Axiom 3:
+    \begin{align*}
+        \qq(B) &= \qq(B \cap A_1) + \qq(B \cap A_2) + \cdots + \qq(B \cap A_n) \\
+        &= \qq(A_1)\qq(B|A_1) + \qq(A_2)\qq(B|A_2) + \cdots + \qq(A_n)\qq(B|A_n) \\
+    \end{align*}
+\end{proof}
+So for the example, we can see that $D_4, D_6, D_{10}$ form a partition of the sample space, so:
+\begin{align*} 
+    qq(\text{Roll a} \ 5) &= \qq(D_4)\qq(\text{Roll a} \ 5 | D_4) + \qq(D_6)\qq(\text{Roll a} \ 5 | D_6) + \qq(D_{10})\qq(\text{Roll a} \ 5 | D_{10}) \\ 
+&= \frac{1}{3} \times 0 + \frac{1}{3} \times \frac{1}{6} + \frac{1}{3} \times \frac{1}{10} \\
+&= 0.089
+\end{align*}
+\section{Bayes' Theorem}
+\begin{theorem}[Bayes' Theorem]
+    For events $A,B$ with $\qq(A), \qq(B) > 0$ we have:
+    \[ \qq(A|B) = \frac{\qq(A)\qq(B|A)}{\qq(B)} \]
+\end{theorem}
+\begin{proof}
+    From the definitions of conditional probability we obtain:
+    \begin{align*}
+        \qq(A|B) = \frac{\qq(A \cap B)}{\qq(B)} &= \qq(A \cap B) = \qq(A|B)\qq(B) \\
+        \qq(B|A) = \frac{\qq(A \cap B)}{\qq(A)} &= \qq(A \cap B) = \qq(B|A)\qq(A) \\
+    \end{align*}
+    \[ \qq(A|B)\qq(B) = \qq(B|A)\qq(A) \]
+    \[ \qq(A|B) = \frac{\qq(A) \qq(B|A)}{\qq(B)} \]
+\end{proof}
+\newpage 
+\begin{theorem}
+    Let $A_1, A_2, \ldots, A_n$ be a partition of a sample space $\Omega$, and $B$ be another event. Then for 
+    all $i = 1, 2, \ldots, n$:
+    \[\qq(A_i |B ) = \frac{\qq(A_i)\qq(B|A_i)}{\sum_{j=1}^{n} \qq(A_j)\qq(B|A_j)}\]
+\end{theorem}
+\section{Diagnostic Testing}
+We are given the following information for a rare type of disease:
+\begin{itemize}
+    \item About $2\%$ of the population have the disease
+    \item Tests are $95\%$ accurate in the sense of:
+    \begin{align*}
+        \qq(Positive \ Result \ | \ D) &= 0.95 \\ 
+        \qq(Negative \ Result \ | \ D^c) &= 0.95 
+    \end{align*} 
+\end{itemize}
+So, given you have a positive result, what is the probability you have the disease?\\
+\textit{Sol.} \\ 
+Let $D$ and $D^c$ be the event that you do and don't have the disease respectively, and let $P$ and $P^c$ be the  
+event of a positive and negative result respectively. We know the following:
+\begin{align}
+    \qq(D) &= 0.02 \implies \qq(D^c) = 1 - \qq(D) = 0.98 \\ 
+    \qq(P | D) &= 0.95 \\ 
+    \qq(P^c | D^c) &= 0.95 \implies \qq(P | D^c) = 0.05 
+\end{align}
+So by Bayes' Theorem: 
+\[ \qq(D|P) = \frac{\qq(D)\qq(P|D)}{\qq(P)} \]
+Using that $D, D^c$ is a partition on $\Omega$, the law of total probability gives us:
+\begin{align*}
+\qq(B) &= \sum_{j=1}^{n} \qq(A_j) \qq(B | A_j) \\
+\intertext{Using that $B = P, n = 2, A_1 = D, A_2 = D^c$}
+\qq(P) &= \qq(D)\qq(P|D) + \qq(D^c)\qq(P|D^c) \\
+\qq(D|P) &= \frac{\qq(D)\qq(P|D)}{\qq(D)\qq(P|D) + \qq(D^c)\qq(P|D^c)}
+\intertext{So}
+\qq(D|P) &= \frac{0.02 \times 0.95}{(0.02 \times 0.95) + (0.98 \times 0.05)}\\
+&= 0.28 
+\end{align*}
+That concludes Chapter 6.
+\end{document}

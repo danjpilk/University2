@@ -1,0 +1,20 @@
+PWD e:/University/TeXed Lecture Notes/Year 1/MATH1700 2/chapters/Chapter 4
+INPUT e:/TeX/texlive/2026/texmf.cnf
+INPUT e:/TeX/texlive/2026/texmf-dist/web2c/texmf.cnf
+INPUT e:/TeX/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
+INPUT e:/University/TeXed Lecture Notes/Year 1/MATH1700 2/chapters/Chapter 4/chap4.tex
+OUTPUT chap4.log
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty
+INPUT ../../prob.tex
+INPUT ../../prob.tex
+INPUT ../../prob.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/base/report.cls
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/base/report.cls
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/base/size11.clo
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/base/size11.clo
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/base/size11.clo
+INPUT e:/TeX/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map
+INPUT e:/TeX/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr10.tfm

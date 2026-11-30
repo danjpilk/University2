@@ -1,8 +1,8 @@
-PWD c:/View/Completed/grouptheory
+PWD e:/TeXed Lecture Notes/Year 1/MATH1120/grouptheory
 INPUT e:/TeX/texlive/2026/texmf.cnf
 INPUT e:/TeX/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT e:/TeX/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT c:/View/Completed/grouptheory/groups1.tex
+INPUT e:/TeXed Lecture Notes/Year 1/MATH1120/grouptheory/groups1.tex
 OUTPUT groups1.log
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/base/article.cls
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/base/article.cls
