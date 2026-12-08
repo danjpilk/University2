@@ -24,7 +24,8 @@
     urlcolor=cyan,
     pdftitle={Mathematics Notes},
 }
-\addtocontents{toc}{\protect\hypersetup{linkcolor=black}}
+
+
 
 
 
@@ -32,8 +33,9 @@
 
 \usepackage{subfiles}
 \usepackage{framed}
+\usepackage{mdframed}
 \definecolor{shadecolor}{gray}{0.92}
-
+\usepackage{cleveref}
 % --- TikZ ---
 
 \usepackage{tikz}
@@ -47,26 +49,120 @@
 
 \definecolor{mred}{rgb}{0.5,0,0}
 
+\usepackage{tcolorbox}
+% --- Color Palette ---
+\definecolor{thmBlue}{HTML}{1E40AF}     % Deep Blue (Theorem, Proposition)
+\definecolor{lemTeal}{HTML}{0F766E}     % Teal (Lemma)
+\definecolor{defAmber}{HTML}{B45309}    % Warm Amber (Definition)
+\definecolor{prfGray}{HTML}{4B5563}     % Slate Gray (Proof)
+\definecolor{exmRed}{HTML}{B31751}      % Red (Example)
+\definecolor{remViolet}{HTML}{6D28D9}   % Violet (Remark)
+\definecolor{claimRed}{HTML}{992B2B}    % Dark Red (Claim)
+\tcbuselibrary{theorems, skins, breakable, xparse}
+\usepackage{enumitem}
+\tcbset{
+  mathbox/.style={
+    enhanced,
+    breakable,
+    % --- Main Box Appearance ---
+    arc=4pt,
+    boxrule=0.8pt,
+    left=10pt, right=10pt, top=12pt, bottom=8pt,
+    before skip=14pt, after skip=12pt,
+    parbox=false,
+    before upper={%
+      \setlength{\parskip}{4pt}%
+      \setlist[itemize]{leftmargin=1.5em, itemsep=2pt, topsep=4pt}%
+      \setlist[enumerate]{leftmargin=1.8em, itemsep=2pt, topsep=4pt}%
+      \setlist[description]{leftmargin=1.5em, labelindent=0pt, itemsep=3pt, topsep=4pt}%
+    },
+    % --- Floating Pill Title Settings ---
+    attach boxed title to top left={yshift=-2.5mm, xshift=4mm},
+    fonttitle=\bfseries\sffamily\small,
+    coltitle=white,
+    boxed title style={
+      arc=3pt,
+      boxrule=0pt,
+      left=6pt, right=6pt, top=2pt, bottom=2pt
+    }
+  }
+}
 
 % --- Theorem Environments ---
 % This links the numbering of theorems, lemmas, and definitions together.
-\theoremstyle{definition}
-\newtheorem{definition}{Definition}[chapter]
-\newtheorem{example}[definition]{Example}
+% All share the same numbering counter ("theorem") within sections
+\NewTColorBox[auto counter, number within=section, crefname={theorem}{theorems}]{theorem}{ o }{%
+  mathbox,
+  colback=thmBlue!4!white,
+  colframe=thmBlue,
+  colbacktitle=thmBlue,
+  title={Theorem~\thetcbcounter\IfValueT{#1}{ (#1)}}
+}
 
-\theoremstyle{plain}
-\newtheorem{theorem}[definition]{Theorem}
-\newtheorem{lemma}[definition]{Lemma}
-\newtheorem{corollary}[definition]{Corollary}
-\newtheorem{proposition}[definition]{Proposition}
+\NewTColorBox[use counter from=theorem, crefname={lemma}{lemmas}]{lemma}{ o }{%
+  mathbox,
+  colback=lemTeal!4!white,
+  colframe=lemTeal,
+  colbacktitle=lemTeal,
+  title={Lemma~\thetcbcounter\IfValueT{#1}{ (#1)}}
+}
 
-\theoremstyle{remark}
-\newtheorem*{remark}{Remark} % The asterisk removes numbering for remarks
+\NewTColorBox[use counter from=theorem,crefname={proposition}{propositions} ]{proposition}{ o }{%
+  mathbox,
+  colback=thmBlue!3!white,
+  colframe=thmBlue!75!black,
+  colbacktitle=thmBlue!75!black,
+  title={Proposition~\thetcbcounter\IfValueT{#1}{ (#1)}}
+}
 
+\NewTColorBox[use counter from=theorem, crefname={definition}{definitions}]{definition}{ o }{%
+  mathbox,
+  colback=defAmber!5!white,
+  colframe=defAmber,
+  colbacktitle=defAmber,
+  title={Definition~\thetcbcounter\IfValueT{#1}{ (#1)}}
+}
 
-\newtheorem{exercise}{Exercise}[chapter]
-\newtheorem*{exercise*}{Exercise}  % unnumbered, for one-off inline prompts
+\NewTColorBox[use counter from=theorem, crefname={example}{examples}]{example}{ o }{%
+  mathbox,
+  colback=exmRed!5!white,
+  colframe=exmRed,
+  colbacktitle=exmRed,
+  title={Example~\thetcbcounter\IfValueT{#1}{ (#1)}}
+}
 
+\NewTColorBox[use counter from=theorem]{remark}{ o }{%
+  mathbox,
+  colback=remViolet!4!white,
+  colframe=remViolet,
+  colbacktitle=remViolet,
+  title={Remark~\thetcbcounter\IfValueT{#1}{ (#1)}}
+}
+
+\NewTColorBox[use counter from=theorem]{claim}{ o }{% 
+  mathbox,
+  colback=claimRed!5!white, 
+  colframe=claimRed, 
+  colbacktitle=claimRed,
+  title={Claim~\thetcbcounter\IfValueT{#1}{ (#1)}}
+}
+
+% --- Proof Box (Left-accented, minimal) ---
+\newenvironment{myproof}[1][\proofname]{%
+  \begin{tcolorbox}[
+    enhanced,
+    breakable,
+    blanker,
+    borderline west={2pt}{0pt}{prfGray!60},
+    left=10pt,
+    top=2pt, bottom=2pt,
+    before skip=6pt, after skip=12pt
+  ]
+  \noindent\textit{\textbf{#1.}}\hspace{0.5em}%
+}{%
+  \hfill$\blacksquare$
+  \end{tcolorbox}
+}
 
 % --- Custom Shortcuts (Macros) ---
 % Blackboard bold letters for standard sets
@@ -77,7 +173,7 @@
 \newcommand{\C}{\mathbb{C}}
 \newcommand{\qq}{\mathbb{P}}
 \newcommand{\E}{\mathbb{E}}
-
+\newcommand{\seq}[1]{\left(#1\right)}
 
 \DeclareMathOperator{\Span}{Span}
 \DeclareMathOperator{\Null}{Null}
@@ -87,7 +183,7 @@
 \DeclareMathOperator{\nullity}{nullity}
 \DeclareMathOperator{\im}{im}
 \DeclareMathOperator{\rges}{Range}
-
+\DeclareMathOperator{\cov}{Cov}
 % Roman d for integrals
 \letcs\originald{\encodingdefault\string\d}
 \DeclareRobustCommand*{\d}[1]{\ifmmode\mathop{}\!\mathrm{d} #1\else\expandafter\originald #1\fi}
@@ -107,10 +203,14 @@
     \frac{\partial^{#1} #2}{\partial #3^{#1}}
   }
 }
-
+\usepackage{listofitems}
 % Permutation cycle notation, see https://tex.stackexchange.com/questions/135868/permutation-cycle-notation
 \newcommand\cycle[2][~~]{
   \setsepchar{ }
   \readlist\thecycle{#2}
   (\foreachitem\i\in\thecycle{\ifnum\icnt=1\else#1\fi\i})
+}
+
+\newcommand{\modulo}[1]{
+  \left(\text{mod} \ {#1}\right)
 }

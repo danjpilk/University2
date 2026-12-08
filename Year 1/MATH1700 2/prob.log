@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.29)  30 NOV 2026 09:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.29)  8 DEC 2026 16:57
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -321,12 +321,142 @@ Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
 \fb@frh=\dimen179
 \FrameRule=\dimen180
 \FrameSep=\dimen181
-) (e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/mdframed/mdframed.sty
+Package: mdframed 2013/07/01 1.9b: mdframed
+ (e:/TeX/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty (e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-09-09 L3 programming layer (loader) 
+ (e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count315
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/zref/zref-abspage.sty
+Package: zref-abspage 2026-09-16 v2.38 Module abspage for zref (HO)
+ (e:/TeX/texlive/2026/texmf-dist/tex/latex/zref/zref-base.sty
+Package: zref-base 2026-09-16 v2.38 Module base for zref (HO)
+ (e:/TeX/texlive/2026/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+Package zref Info: New property list: main on input line 772.
+Package zref Info: New property: default on input line 773.
+Package zref Info: New property: page on input line 774.
+)
+\c@abspage=\count316
+Package zref Info: New property: abspage on input line 68.
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty
+Package: needspace 2025/03/13 v1.3e reserve vertical space
+)
+\mdf@templength=\skip78
+\c@mdf@globalstyle@cnt=\count317
+\mdf@skipabove@length=\skip79
+\mdf@skipbelow@length=\skip80
+\mdf@leftmargin@length=\skip81
+\mdf@rightmargin@length=\skip82
+\mdf@innerleftmargin@length=\skip83
+\mdf@innerrightmargin@length=\skip84
+\mdf@innertopmargin@length=\skip85
+\mdf@innerbottommargin@length=\skip86
+\mdf@splittopskip@length=\skip87
+\mdf@splitbottomskip@length=\skip88
+\mdf@outermargin@length=\skip89
+\mdf@innermargin@length=\skip90
+\mdf@linewidth@length=\skip91
+\mdf@innerlinewidth@length=\skip92
+\mdf@middlelinewidth@length=\skip93
+\mdf@outerlinewidth@length=\skip94
+\mdf@roundcorner@length=\skip95
+\mdf@footenotedistance@length=\skip96
+\mdf@userdefinedwidth@length=\skip97
+\mdf@needspace@length=\skip98
+\mdf@frametitleaboveskip@length=\skip99
+\mdf@frametitlebelowskip@length=\skip100
+\mdf@frametitlerulewidth@length=\skip101
+\mdf@frametitleleftmargin@length=\skip102
+\mdf@frametitlerightmargin@length=\skip103
+\mdf@shadowsize@length=\skip104
+\mdf@extratopheight@length=\skip105
+\mdf@subtitleabovelinewidth@length=\skip106
+\mdf@subtitlebelowlinewidth@length=\skip107
+\mdf@subtitleaboveskip@length=\skip108
+\mdf@subtitlebelowskip@length=\skip109
+\mdf@subtitleinneraboveskip@length=\skip110
+\mdf@subtitleinnerbelowskip@length=\skip111
+\mdf@subsubtitleabovelinewidth@length=\skip112
+\mdf@subsubtitlebelowlinewidth@length=\skip113
+\mdf@subsubtitleaboveskip@length=\skip114
+\mdf@subsubtitlebelowskip@length=\skip115
+\mdf@subsubtitleinneraboveskip@length=\skip116
+\mdf@subsubtitleinnerbelowskip@length=\skip117
+ (e:/TeX/texlive/2026/texmf-dist/tex/latex/mdframed/md-frame-0.mdf
+File: md-frame-0.mdf 2013/07/01\ 1.9b: md-frame-0
+)
+\mdf@frametitlebox=\box57
+\mdf@footnotebox=\box58
+\mdf@splitbox@one=\box59
+\mdf@splitbox@two=\box60
+\mdf@splitbox@save=\box61
+\mdfsplitboxwidth=\skip118
+\mdfsplitboxtotalwidth=\skip119
+\mdfsplitboxheight=\skip120
+\mdfsplitboxdepth=\skip121
+\mdfsplitboxtotalheight=\skip122
+\mdfframetitleboxwidth=\skip123
+\mdfframetitleboxtotalwidth=\skip124
+\mdfframetitleboxheight=\skip125
+\mdfframetitleboxdepth=\skip126
+\mdfframetitleboxtotalheight=\skip127
+\mdffootnoteboxwidth=\skip128
+\mdffootnoteboxtotalwidth=\skip129
+\mdffootnoteboxheight=\skip130
+\mdffootnoteboxdepth=\skip131
+\mdffootnoteboxtotalheight=\skip132
+\mdftotallinewidth=\skip133
+\mdfboundingboxwidth=\skip134
+\mdfboundingboxtotalwidth=\skip135
+\mdfboundingboxheight=\skip136
+\mdfboundingboxdepth=\skip137
+\mdfboundingboxtotalheight=\skip138
+\mdf@freevspace@length=\skip139
+\mdf@horizontalwidthofbox@length=\skip140
+\mdf@verticalmarginwhole@length=\skip141
+\mdf@horizontalspaceofbox=\skip142
+\mdfsubtitleheight=\skip143
+\mdfsubsubtitleheight=\skip144
+\c@mdfcountframes=\count318
+
+****** mdframed patching \endmdf@trivlist
+
+****** -- success******
+
+\mdf@envdepth=\count319
+\c@mdf@env@i=\count320
+\c@mdf@env@ii=\count321
+\c@mdf@zref@counter=\count322
+Package zref Info: New property: mdf@pagevalue on input line 895.
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
+Package: cleveref 2018/03/27 v0.21.4 Intelligent cross-referencing
+Package cleveref Info: `hyperref' support loaded on input line 2370.
+LaTeX Info: Redefining \cref on input line 2370.
+LaTeX Info: Redefining \Cref on input line 2370.
+LaTeX Info: Redefining \crefrange on input line 2370.
+LaTeX Info: Redefining \Crefrange on input line 2370.
+LaTeX Info: Redefining \cpageref on input line 2370.
+LaTeX Info: Redefining \Cpageref on input line 2370.
+LaTeX Info: Redefining \cpagerefrange on input line 2370.
+LaTeX Info: Redefining \Cpagerefrange on input line 2370.
+LaTeX Info: Redefining \labelcref on input line 2370.
+LaTeX Info: Redefining \labelcpageref on input line 2370.
+Package cleveref Info: `amsthm' support loaded on input line 3026.
+)
+==> First Aid for cleveref.sty applied!
+(e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
 \pgfutil@everybye=\toks33
 \pgfutil@tempdima=\dimen182
 \pgfutil@tempdimb=\dimen183
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
-\pgfutil@abb=\box57
+\pgfutil@abb=\box62
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)
 Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
 ))
@@ -364,14 +494,14 @@ Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 \pgf@yd=\dimen195
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count315
-\c@pgf@countb=\count316
-\c@pgf@countc=\count317
-\c@pgf@countd=\count318
+\c@pgf@counta=\count323
+\c@pgf@countb=\count324
+\c@pgf@countc=\count325
+\c@pgf@countd=\count326
 \t@pgf@toka=\toks37
 \t@pgf@tokb=\toks38
 \t@pgf@tokc=\toks39
-\pgf@sys@id@count=\count319
+\pgf@sys@id@count=\count327
  (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
 File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
 )
@@ -382,21 +512,21 @@ File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
 File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
 ))) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfsyssoftpath@smallbuffer@items=\count320
-\pgfsyssoftpath@bigbuffer@items=\count321
+\pgfsyssoftpath@smallbuffer@items=\count328
+\pgfsyssoftpath@bigbuffer@items=\count329
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
 Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
  (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
 \pgfmath@dimen=\dimen196
-\pgfmath@count=\count322
-\pgfmath@box=\box58
+\pgfmath@count=\count330
+\pgfmath@box=\box63
 \pgfmath@toks=\toks40
 \pgfmath@stack@operand=\toks41
 \pgfmath@stack@operation=\toks42
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count323
+\c@pgfmathroundto@lastzeros=\count331
 )) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@picminx=\dimen197
@@ -423,10 +553,10 @@ File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@shorten@start@additional=\dimen270
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfpic=\box59
-\pgf@hbox=\box60
-\pgf@layerbox@main=\box61
-\pgf@picture@serial@count=\count324
+\pgfpic=\box64
+\pgf@hbox=\box65
+\pgf@layerbox@main=\box66
+\pgf@picture@serial@count=\count332
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgflinewidth=\dimen271
@@ -447,13 +577,13 @@ File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@max=\dimen276
-\pgf@sys@shading@range@num=\count325
-\pgf@shadingcount=\count326
+\pgf@sys@shading@range@num=\count333
+\pgf@shadingcount=\count334
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfexternal@startupbox=\box62
+\pgfexternal@startupbox=\box67
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
@@ -464,7 +594,7 @@ File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
 File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfnodeparttextbox=\box63
+\pgfnodeparttextbox=\box68
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
@@ -483,7 +613,7 @@ Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
 Package: tikz 2026-08-01 v3.1.12 (3.1.12)
  (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@plot@mark@count=\count327
+\pgf@plot@mark@count=\count335
 \pgfplotmarksize=\dimen281
 )
 \tikz@lastx=\dimen282
@@ -494,21 +624,21 @@ File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \tikz@lastmovetoy=\dimen287
 \tikzleveldistance=\dimen288
 \tikzsiblingdistance=\dimen289
-\tikz@figbox=\box64
-\tikz@figbox@bg=\box65
-\tikz@tempbox=\box66
-\tikz@tempbox@bg=\box67
-\tikztreelevel=\count328
-\tikznumberofchildren=\count329
-\tikznumberofcurrentchild=\count330
-\tikz@fig@count=\count331
+\tikz@figbox=\box69
+\tikz@figbox@bg=\box70
+\tikz@tempbox=\box71
+\tikz@tempbox@bg=\box72
+\tikztreelevel=\count336
+\tikznumberofchildren=\count337
+\tikznumberofcurrentchild=\count338
+\tikz@fig@count=\count339
  (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfmatrixcurrentrow=\count332
-\pgfmatrixcurrentcolumn=\count333
-\pgf@matrix@numberofcolumns=\count334
+\pgfmatrixcurrentrow=\count340
+\pgfmatrixcurrentcolumn=\count341
+\pgf@matrix@numberofcolumns=\count342
 )
-\tikz@expandcount=\count335
+\tikz@expandcount=\count343
  (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.meta.code.tex
@@ -523,28 +653,28 @@ File: pgflibraryarrows.meta.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfdecoratedinputsegmentcompleteddistance=\dimen296
 \pgfdecoratedinputsegmentremainingdistance=\dimen297
 \pgf@decorate@distancetomove=\dimen298
-\pgf@decorate@repeatstate=\count336
+\pgf@decorate@repeatstate=\count344
 \pgfdecorationsegmentamplitude=\dimen299
 \pgfdecorationsegmentlength=\dimen300
 )
-\tikz@lib@dec@box=\box68
+\tikz@lib@dec@box=\box73
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathreplacing.code.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/latex/spath3/tikzlibrarycalligraphy.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/latex/spath3/spath3.sty
 Package: spath3 2026/05/31 v2.9 Functions for manipulating PGF soft paths
-\g__spath_output_int=\count337
+\g__spath_output_int=\count345
 \l__spath_tmpa_dim=\dimen301
 \l__spath_tmpb_dim=\dimen302
-\l__spath_tmpa_int=\count338
-\l__spath_tmpb_int=\count339
+\l__spath_tmpa_int=\count346
+\l__spath_tmpb_int=\count347
 \l__spath_move_x_dim=\dimen303
 \l__spath_move_y_dim=\dimen304
 \l__spath_rectx_dim=\dimen305
 \l__spath_recty_dim=\dimen306
-\g__spath_anon_int=\count340
+\g__spath_anon_int=\count348
 )
-\l__cal_tmpa_int=\count341
-\l__cal_tmpb_int=\count342
-\g__cal_path_component_int=\count343
-\g__cal_label_int=\count344
+\l__cal_tmpa_int=\count349
+\l__cal_tmpb_int=\count350
+\g__cal_path_component_int=\count351
+\g__cal_label_int=\count352
 \l__cal_tmpa_dim=\dimen307
 \l__cal_tmpb_dim=\dimen308
 \l__cal_tmpc_dim=\dimen309
@@ -564,18 +694,17 @@ Package: pgfplots 2026/08/26 v1.18.3 Data Visualization (1.18.3)
 \t@pgfplots@tokb=\toks46
 \t@pgfplots@tokc=\toks47
 \pgfplots@tmpa=\dimen317
-\c@pgfplots@coordindex=\count345
-\c@pgfplots@scanlineindex=\count346
- (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric.code.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_loader.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex)
-(e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructure.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructureext.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsarray.code.tex
-\c@pgfplotsarray@tmp=\count347
+\c@pgfplots@coordindex=\count353
+\c@pgfplots@scanlineindex=\count354
+ (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric.code.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_loader.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructure.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructureext.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count355
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsmatrix.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstableshared.code.tex
-\c@pgfplotstable@counta=\count348
+\c@pgfplotstable@counta=\count356
 \t@pgfplotstable@a=\toks48
 ) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsdeque.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.data.code.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplots.surfshading.code.tex
-\c@pgfplotslibrarysurf@no=\count349
+\c@pgfplotslibrarysurf@no=\count357
  (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.code.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandler.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage.code.tex))) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessing.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.tex) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathmorphing.code.tex (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathmorphing.code.tex)) (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplots.contourlua.code.tex)
-\pgfplots@numplots=\count350
+\pgfplots@numplots=\count358
 \pgfplots@xmin@reg=\dimen318
 \pgfplots@xmax@reg=\dimen319
 \pgfplots@ymin@reg=\dimen320
@@ -586,14 +715,72 @@ Package: pgfplots 2026/08/26 v1.18.3 Data Visualization (1.18.3)
 File: tikzlibraryplotmarks.code.tex 2026-08-01 v3.1.12 (3.1.12)
  (e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2026-08-01 v3.1.12 (3.1.12)
-)))
-\c@definition=\count351
-\c@exercise=\count352
-LaTeX Info: Redefining \d on input line 93.
-) (./lecture-preamble.tex) (e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
-File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count353
-) (./prob.aux)
+))) (e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2026/05/28 version 6.10.0 text color boxes
+ (e:/TeX/texlive/2026/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks49
+\verbatim@line=\toks50
+\verbatim@in@stream=\read3
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+ (e:/TeX/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box74
+\tcb@upperbox=\box75
+\tcb@lowerbox=\box76
+\tcb@phantombox=\box77
+\c@tcbbreakpart=\count359
+\c@tcblayer=\count360
+\c@tcolorbox@number=\count361
+\l__tcobox_tmpa_box=\box78
+\l__tcobox_tmpa_dim=\dimen324
+\tcb@temp=\box79
+\tcb@temp=\box80
+\tcb@temp=\box81
+\tcb@temp=\box82
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbtheorems.code.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.10.0'
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.10.0'
+(e:/TeX/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
+Package: tikzfill.image 2026/04/23 v1.2.0 Image filling library for TikZ
+ (e:/TeX/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex
+File: tikzlibraryfill.image.code.tex 2026/04/23 v1.2.0 Image filling library
+\l__tikzfill_tmpa_dim=\dimen325
+\l__tikzfill_tmpb_dim=\dimen326
+\l__tikzfill_img_box=\box83
+)) (e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.10.0'
+)) (e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.10.0'
+(e:/TeX/texlive/2026/texmf-dist/tex/latex/pdfcol/pdfcol.sty
+Package: pdfcol 2026-06-20 v1.8 Handle new color stacks for pdfTeX (HO)
+)
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box84
+\tcb@totalupperbox=\box85
+\tcb@totallowerbox=\box86
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbxparse.code.tex
+Library (tcolorbox): 'tcbxparse.code.tex' version '6.10.0'
+) (e:/TeX/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip145
+\enit@outerparindent=\dimen327
+\enit@toks=\toks51
+\enit@inbox=\box87
+\enit@count@id=\count362
+\enitdp@description=\count363
+)
+\c@tcb@cnt@theorem=\count364
+LaTeX Info: Redefining \d on input line 189.
+ (e:/TeX/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.sty (e:/TeX/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.tex
+\loi_cnt_foreach_nest=\count365
+\loi_nestcnt=\count366
+)
+Package: listofitems 2024/03/09 v1.65 Grab items in lists using user-specified sep char (CT)
+)) (./lecture-preamble.tex) (./prob.aux)
 \openout1 = `prob.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 11.
@@ -635,17 +822,17 @@ Package microtype Info: No adjustment of character kerning.
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 ) (e:/TeX/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count354
-\scratchdimen=\dimen324
-\scratchbox=\box69
-\nofMPsegments=\count355
-\nofMParguments=\count356
-\everyMPshowfont=\toks49
-\MPscratchCnt=\count357
-\MPscratchDim=\dimen325
-\MPnumerator=\count358
-\makeMPintoPDFobject=\count359
-\everyMPtoPDFconversion=\toks50
+\scratchcounter=\count367
+\scratchdimen=\dimen328
+\scratchbox=\box88
+\nofMPsegments=\count368
+\nofMParguments=\count369
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count370
+\MPscratchDim=\dimen329
+\MPnumerator=\count371
+\makeMPintoPDFobject=\count372
+\everyMPtoPDFconversion=\toks53
 ) (e:/TeX/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
@@ -706,14 +893,18 @@ Chapter 5.
 
 ]
 Chapter 6.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmss' (encoding: OT1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
 [7
 
-{e:/TeX/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+{e:/TeX/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}] [8]
 Overfull \hbox (43.69032pt too wide) detected at line 48
 []
  []
 
-[8]) (./chapters/Chapter 7/chap7.tex [9]
+[9] [10]) (./chapters/Chapter 7/chap7.tex [11]
 Chapter 7.
 
 Underfull \hbox (badness 10000) in paragraph at lines 9--12
@@ -725,46 +916,50 @@ Underfull \hbox (badness 10000) in paragraph at lines 22--23
 
  []
 
-[10
+[12
 
-]
-Underfull \hbox (badness 10000) in paragraph at lines 46--48
+] [13]
+Underfull \hbox (badness 10000) in paragraph at lines 46--54
 
  []
 
-) (./chapters/Chapter 8/chap8.tex [11]
+) (./chapters/Chapter 8/chap8.tex [14]
 Chapter 8.
-) (./chapters/Chapter 9/chap9.tex [12
+) (./chapters/Chapter 9/chap9.tex [15
 
 ]
 Chapter 9.
-) (./chapters/Chapter 12/chap12.tex [13
+) (./chapters/Chapter 12/chap12.tex [16
 
 ]
 Chapter 10.
-[14
+[17
 
-]) [15] (./prob.aux)
+] [18]) (./chapters/Chapter 17/chap17.tex [19]
+Chapter 11.
+) [20
+
+] (./prob.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `prob.out' has not changed.
-(rerunfilecheck)             Checksum: EA83B06FAE9DA192909FFBB5F22BD1BA;3094.
+(rerunfilecheck)             Checksum: C0ACA102CDE0992745B9D7AFF30F4276;3387.
  ) 
 Here is how much of TeX's memory you used:
- 35505 strings out of 468183
- 819923 string characters out of 5430427
- 1398150 words of memory out of 5000000
- 63974 multiletter control sequences out of 15000+600000
- 641333 words of font info for 130 fonts, out of 8000000 for 9000
+ 42458 strings out of 468183
+ 995865 string characters out of 5430427
+ 1553243 words of memory out of 5000000
+ 70835 multiletter control sequences out of 15000+600000
+ 641420 words of font info for 125 fonts, out of 8000000 for 9000
  430 hyphenation exceptions out of 8191
- 107i,15n,110p,1055b,793s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on prob.pdf (16 pages, 209012 bytes).
+ 107i,15n,110p,1055b,1495s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
+Output written on prob.pdf (21 pages, 232846 bytes).
 PDF statistics:
- 276 PDF objects out of 1000 (max. 8388607)
- 225 compressed objects within 3 object streams
- 55 named destinations out of 1000 (max. 500000)
- 34965 words of extra memory for PDF output out of 35830 (max. 10000000)
+ 317 PDF objects out of 1000 (max. 8388607)
+ 259 compressed objects within 3 object streams
+ 66 named destinations out of 1000 (max. 500000)
+ 39077 words of extra memory for PDF output out of 42996 (max. 10000000)
 

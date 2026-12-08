@@ -1,0 +1,16 @@
+\contentsline {chapter}{\numberline {1}Fundamental Group Theory}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Sets}{2}{section.1.1}%
+\contentsline {chapter}{\numberline {2}Groups of Symmetries}{3}{chapter.2}%
+\contentsline {chapter}{\numberline {3}Structure of Groups}{4}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Further Study of Cyclic Groups}{4}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Equivalence Relations}{5}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Equivalence Classes}{7}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Addition Modulo n}{8}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Multiplication Modulo $n$}{11}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Isomorphisms}{11}{section.3.6}%
+\contentsline {chapter}{\numberline {4}Group Actions}{12}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Group Actions}{12}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Orbits}{12}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Cosets}{12}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Lagrange's Theorem}{12}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Orbit-Stabiliser Theorem}{12}{section.4.5}%

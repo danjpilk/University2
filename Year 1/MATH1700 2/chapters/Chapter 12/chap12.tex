@@ -52,5 +52,22 @@ Irrespective if $X,Y$ are independent or not.
 \end{example}
 
 \section{Covariance}
-
+\begin{definition}[Covariance]
+    Let $X$ and $Y$ be r.v's with expectations $\E X = \mu_X, \E Y = \mu_Y$ respectively. Then 
+    their covariance is defined as: 
+    \[\cov(X,Y) = \E (X - \mu_X)(Y- \mu_Y)\]
+\end{definition}
+\begin{theorem}
+    Let $X$ and $Y$ be two random variables with expectation $\mu_X, \mu_Y$ respectively, their covariance 
+    is given as: 
+    \[\cov(X,Y) = \E XY - \mu_X \mu_Y\]
+\end{theorem}
+\begin{proof}
+    \begin{align*}
+        \cov(X,Y) &= \E(X- \mu_X)(Y - \mu_Y) \\ 
+        &= \E\left(XY - X \mu_Y - Y \mu_X + \mu_X \mu_Y\right) \\
+        &= \E(XY) - \mu_Y \E X - \mu_X \E Y + \mu_X \mu_Y \\ 
+        &= \E(XY) - \mu_X \mu_Y 
+    \end{align*}
+\end{proof}
 \end{document}

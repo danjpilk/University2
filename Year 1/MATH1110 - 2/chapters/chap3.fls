@@ -1,0 +1,10 @@
+PWD e:/University/TeXed Lecture Notes/Year 1/MATH1110 - 2/chapters
+INPUT e:/TeX/texlive/2026/texmf.cnf
+INPUT e:/TeX/texlive/2026/texmf-dist/web2c/texmf.cnf
+INPUT e:/TeX/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
+INPUT e:/University/TeXed Lecture Notes/Year 1/MATH1110 - 2/chapters/chap3.tex
+OUTPUT chap3.log
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty

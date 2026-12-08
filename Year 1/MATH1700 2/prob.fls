@@ -123,6 +123,30 @@ INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/framed/framed.sty
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/framed/framed.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/mdframed/mdframed.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/mdframed/mdframed.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/zref/zref-abspage.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/zref/zref-abspage.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/zref/zref-base.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/zref/zref-base.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/auxhook/auxhook.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/auxhook/auxhook.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/graphics/color.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/mdframed/md-frame-0.mdf
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/mdframed/md-frame-0.mdf
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/mdframed/md-frame-0.mdf
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
@@ -389,13 +413,36 @@ INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.code.tex
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.code.tex
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tools/verbatim.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tools/verbatim.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/environ/environ.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/environ/environ.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbtheorems.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/pdfcol/pdfcol.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/pdfcol/pdfcol.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbxparse.code.tex
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.sty
+INPUT e:/TeX/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.tex
 INPUT ./lecture-preamble.tex
 INPUT ./lecture-preamble.tex
 INPUT ./lecture-preamble.tex
 INPUT ./lecture-preamble.tex
 INPUT lecture-preamble.tex
-INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
-INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
 INPUT ./prob.aux
 INPUT ./prob.aux
 INPUT prob.aux
@@ -411,7 +458,6 @@ INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-INPUT e:/TeX/texlive/2026/texmf-dist/tex/latex/graphics/color.sty
 INPUT ./prob.out
 INPUT ./prob.out
 INPUT prob.out
@@ -495,6 +541,8 @@ INPUT ./chapters/Chapter 6/chap6.tex
 INPUT chapters/Chapter 6/chap6.tex
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr12.tfm
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
+INPUT e:/TeX/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmssbx10.tfm
+INPUT e:/TeX/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmssbx10.tfm
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmti10.tfm
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1095.tfm
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
@@ -514,6 +562,10 @@ INPUT ./chapters/Chapter 12/chap12.tex
 INPUT chapters/Chapter 12/chap12.tex
 INPUT ./chapters/Chapter 12/chap12.tex
 INPUT chapters/Chapter 12/chap12.tex
+INPUT ./chapters/Chapter 17/chap17.tex
+INPUT chapters/Chapter 17/chap17.tex
+INPUT ./chapters/Chapter 17/chap17.tex
+INPUT chapters/Chapter 17/chap17.tex
 INPUT prob.aux
 INPUT ./prob.out
 INPUT ./prob.out
@@ -527,6 +579,7 @@ INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb
+INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb
 INPUT e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb

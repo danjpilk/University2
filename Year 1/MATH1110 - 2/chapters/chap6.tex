@@ -1,0 +1,31 @@
+\documentclass[../prob.tex]{subfiles}
+\begin{document}
+\chapter{Limits of Functions}
+\section{Cluster Points \& Limits}
+Informally, the limit of $f(x)$ as $x$ approaches $a$ is $L$ (denoted as $\lim_{x \rightarrow a}f(x) = L$), 
+means that $f(x)$ is \emph{arbitrarily close} to $L$ for all $x$ \emph{sufficiently close to, but different from} $a$. 
+So that means that limits look at the behaviour of the function when $x$ is arbitrarily close to $a$ BUT not at $a$. 
+$a$ doesn't have to be in the domain of $f$, $f(a)$ can be defined or undefined. Even if $f(a)$ is defined, its value 
+is irrelevant to $\lim_{x \rightarrow a} f(x)$. A good example is: 
+\[ f(x) = \frac{\sin x}{x} \]
+Clearly, it is undefined at $x = 0$ but $\lim_{x \rightarrow 0} f(x) = 1$. A proof using \emph{Taylor Series} will be given 
+but this is outside of the scope of the module so if you don't understand Taylor Series at this stage that's okay. \\ 
+The Taylor Series of $\sin x$ centered at $x = 0$ is given as: 
+\[\sin x = \sum_{n=0}^{\infty} \frac{(-1)^n }{(2n+1)!}x^{2n+1} = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \cdots\] 
+So using this, we can find $f(x)$ in terms of a polynomial. 
+\begin{align*} 
+    f(x) &= \frac{\sin x}{x} = \frac{\sum_{n=0}^{\infty} \frac{(-1)^n }{(2n+1)!}x^{2n+1}}{x} \\
+    &= 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \cdots \\ 
+    \lim_{x \rightarrow 0} f(x) &= \lim_{x \rightarrow 0} \left(1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots\right)\\
+    \lim_{x \rightarrow 0} f(x) &= 1
+\end{align*}
+The domain of $f(x)$ is given as $\left(-\infty, 0\right) \cup \left(0, \infty\right)$, but $\lim_{x\rightarrow 0}f(x)$ is well defined. 
+So in order to investigate the behaviour of $f(x)$ for values of $x$ close to but different from $a$, we can 
+consider a sequence $\left(f(x_n)\right)$ where $\seq{x_n}$ is any sequence converging to $a$ but $x_n \neq a$ for all $a$. 
+From onwards, given a set $D \subseteq \R$ we will say that a sequence $a_n$ is in $D$ if for all $n \in \Z^+, a_n \in D$. 
+\begin{definition}[Limit]
+    Let $D \subseteq \R$ and $f: D \rightarrow \R$, then $f$ has a limit $L$ at $a$ if for all sequences $\seq{x_n} \in D \setminus {a}$ such that 
+    $x_n \rightarrow a, f(x_n) \rightarrow L$. We denote $L$ by $\lim_{x \rightarrow a}f(x)$
+\end{definition}
+
+\end{document}

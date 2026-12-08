@@ -1,0 +1,16 @@
+# Fdb version 4
+["pdflatex"] 1796404044.42337 "e:/University/TeXed Lecture Notes/Year 1/MATH1120/Group Notes/chapters/chap3.tex" "chap3.pdf" "chap3" 1796404044.63299 2
+  "../prob.tex" 0 -1 0 ""
+  "chap3.aux" 1796404036 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "chap3.tex" 1796404041 12676 176921495512a8f49acfb78e6dbd53fe ""
+  "e:/TeX/texlive/2026/texmf-dist/tex/latex/import/import.sty" 1792604681 6201 0ad8b5da8e12f60a88d546b2198a56f2 ""
+  "e:/TeX/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.cls" 1792604682 1507 57de335d88fde4e5c924dfed577fdb74 ""
+  "e:/TeX/texlive/2026/texmf-dist/web2c/texmf.cnf" 1790699242 43815 bcd8835056a2dfac260166a1c9541261 ""
+  "e:/TeX/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790701864 3467749 82cee1b67f0e7808646f1d09d9a66be3 ""
+  "e:/TeX/texlive/2026/texmf.cnf" 1790701715 713 e69b156964470283e0530f5060668171 ""
+  "e:/University/TeXed Lecture Notes/Year 1/MATH1120/Group Notes/chapters/chap3.tex" 1796404041 12676 176921495512a8f49acfb78e6dbd53fe ""
+  (generated)
+  "chap3.aux"
+  "chap3.log"
+  "chap3.pdf"
+  (rewritten before read)

@@ -1,0 +1,213 @@
+\documentclass[../prob.tex]{subfiles}
+\begin{document}
+\chapter{Structure of Groups}
+\section{Further Study of Cyclic Groups}
+\begin{definition}[Cyclic Group]
+    A group $G$ is said to be \emph{cyclic} if there exists an element 
+    $g \in G$ such that $G = \langle g \rangle$, with $g$ being called the 
+    \emph{generator} of $G$.
+\end{definition}
+\begin{example}[$\Z$]
+    The group $\left(\Z, +\right)$ has a generator $\langle 1 \rangle$, it has two generators actually, 
+    with $\langle 1 \rangle$ and $\langle -1 \rangle$. Both $1$ and $-1$ generate $\Z$. 
+\end{example}
+\begin{lemma}[Latin Square Property]
+    Let $G$ be a \emph{finite} group. Then every element appears \emph{exactly} once 
+    in any row or column of its Cayley Table. 
+\end{lemma}
+This needs finishing. 
+\newpage
+\section{Equivalence Relations}
+Sometimes we need to say that two mathematical objects have a certain relationship, such 
+as two numbers are equal or one is greater than the other. We can introduce \emph{relations}.
+\begin{definition}[Relation]
+    Let $A$ be a set. Then a \emph{relation} on A is a subset of the Cartesian Product:
+    \[ A \times A =   \{(a,b) | a,b \in A\}  \]
+    If $R \subseteq A \times A$ and $(a,b) \in R$ then we can write $aRb$ to denote this fact. \\ 
+    Some examples of relations on $\R$ are $=, >, <$. 
+\end{definition}
+\begin{definition}[Equivalence Relation]
+    Let $A$ be a set and $R$ be a relation on A. Then $R$ is an equivalence relation 
+    is it satisfied the following: \\
+    \begin{description}
+        \item[Reflexive] \ \\ The relation $R$ is said to be \emph{reflexive} if, for all $a \in A, aRa$
+        \item[Symmetric] \ \\ The relation $R$ is said to be \emph{symmetric} if, for all $a,b \in A, aRb \implies bRa$ 
+        \item[Transitive] \ \\ The relation $R$ is said to be \emph{transitive} if, for all $a,b,c \in A, aRb$ and $bRc$ implies that $aRc$  
+    \end{description}
+    Do note that relations can satisfy some of these, but in order to be an equivalence relation they must
+    satisfy all three.
+\end{definition}
+\begin{example}
+    For example, $<$ is not reflexive since $1 \nless 1$, \\ 
+    $<$ is not symmetric since $2 < 7$ but $7 \nless 2$ \\ 
+    $<$ is transitive since $1 < 2, 2 < 3$ and $1 < 3$, this is due to the ordered property 
+    of $\R$ which we assume without proof \\ 
+    So $<$ is not an equivalence relation. 
+\end{example}
+For integers $a,b$ we can say that $a$ is \emph{divisible by} $b$ if $a = qb, q \in \Z$. It is 
+easier to write this instead of $b | a$ or $a / q = b$. 
+\begin{definition}[Equivalence Modulo $n$]
+    Let $a,b \in \Z$. We can say that $a$ is \emph{equivalent} to $b$ \emph{modulo $n$}, written as:
+    \[a \equiv b \modulo{n}\]
+    If $a-b$ is divisible by $n$, a good example would be $8 \equiv 2 \modulo{6}$
+\end{definition} 
+\begin{lemma}
+    Equivalence modulo $n$ is an equivalence relation on $\Z$
+\end{lemma}
+\begin{proof}
+    \leavevmode
+    \begin{description}
+        \item[Reflexive] So $\forall a \in \Z, a \equiv a \modulo{n}$. \\ 
+        Since $a-a = 0 \times n$ so $a \equiv a \modulo{n}$ so the relation is reflexive.
+        \item[Symmetry] $\forall a,b \in \Z, a \equiv b \modulo{n}$ implies $b \equiv a \modulo{n}$. \\
+        Let $a,b \in \Z, a \equiv b \modulo{n}$ so $a - b = qn, q \in \Z$ so $b -a = -qn$  and since $-q \in \Z$
+        then $b \equiv a \modulo{n}$ so the relation is symmetric.
+        \item[Transitive] $\forall a,b,c \in \Z, a \equiv b \modulo{n}, b \equiv c \modulo{n}$ implies $a \equiv c \modulo{n}$. \\ 
+        Let $a,b,c \in \Z, a \equiv b \modulo{n}, b \equiv c \modulo{n}$ so $a-b = qn, b-c = pn, p,q \in \Z$, then $a - pn - c = qn, a - c = n(p+q)$ and since 
+        $p,q \in \Z, (p+q) \in \Z$ so $a \equiv c \modulo{n}$ so the relation is transitive.
+    \end{description}
+    Since the relation satisfies all three, then it is an equivalence relation. 
+\end{proof}
+\newpage
+\section{Equivalence Classes}
+\begin{definition}[Equivalence Class]
+    Let $S$ be a set and $R$ be an equivalence relation on $S$. Let $x \in S$, then the 
+    \emph{equivalence class} of $x$ is given by: 
+    \[\bar{x}^R = \{y \in S \ \vert \ xRy\}\]
+    We can write it also as $\bar{x}$ if it is clear what $^R$ is.
+\end{definition}
+\begin{example}
+    The equivalence class of the cycle $\cycle[\,]{1 2 3 4}$ is given by: 
+    \[\overline{\cycle[\,]{1 2 3 4}} = \{\cycle[\,]{1 2}, \cycle[\,]{1 2}\cycle[\,]{3 4}, \cycle[\,]{1 2 3}
+    , \cycle[\,]{1 2 4}, \cycle[\,]{1 2 3 4}, \cycle[\,]{1 2 4 3}\} \]
+
+\end{example}
+\begin{theorem}\label{thm:arb}
+    Let $A$ be a set and $R$ and equivalence relation on $A$. 
+    Let $a,b \in A$, then $aRb$ iff $\overline{a} = \overline{b}$
+\end{theorem}
+\begin{definition}[Partition]
+    Let $A$ be a set. A \emph{partition} of $A$ is a collection of subsets of $A$ whose union is $A$ with the property 
+    that an intersection between any two distinct subsets is empty (i.e. subsets are disjoint). In set notation this is 
+    \[A = A_1 \cup A_2 \cup \cdots \cup A_n \]
+    with $A_i \cap A_j = \emptyset, i \neq j$
+\end{definition}
+\begin{lemma}
+    For $\Z_n = \{\overline{0}, \overline{1}, \ldots, \overline{n-1}\}$, all these equivalence classes are distinct.
+\end{lemma}
+\begin{proof}
+    See Proposition~\ref{prop:zncyclic}
+\end{proof}
+\section{Addition Modulo n}
+\begin{definition}
+    The set of 'integers modulo $n$' is one set $\Z_n$ pf equivalence classes for 
+    the relation $\cdot \equiv \cdot \modulo{n}$
+\end{definition}
+\begin{definition}[Addition Modulo $n$]
+    We can define a binary operation $+_n$ on $\Z_n$ by $\overline{x} + \overline{y} = \overline{x+y}$, so $\overline{x}$ is the equivalence classes 
+    of $x$ and $\overline{x+y}$ is the equivalence classes of $x+y$. \\
+\end{definition}
+Perhaps an example could illuminate this concept better, 
+\begin{example}
+    Consider the equivalence classes of $21$ and $42$ under modulo $12$ so,
+    \[ \overline{21} = \{\text{Set of all numbers equivalent to 21 under mod n (12)}\} \]
+    \[ \overline{21} = \{\ldots, -3, 9, 21, 33, \ldots\} \]
+    So the equivalence class of 3 is equivalent to the equivalence class of 21. 
+    \begin{remark}
+    If it is any relief to the reader, when I first heard of this concept of equivalence classes I wrote in my notes,  \\ 
+    \texttt{'nah genuinely what the f*ck is going on'}
+\end{remark}
+    So by our binary operation, $\overline{21} + \overline{42} = \overline{21+42} = \overline{63}$. Do note
+    that the equivalence class of 63 is also equivalent to the equivalence class of -9. 
+\end{example}
+\begin{proposition}\label{prop:zncyclic}
+    $\left(\Z_n, +\right)$ is a cyclic group with $n$ elements.
+\end{proposition}
+\begin{proof}
+    We first claim that: $\Z_n = \underbrace{\{\overline{0}, \overline{1}, \ldots, \overline{n-1}\}}_{distinct}$. So for example:
+    $\Z_3 = \{\overline{0}, \overline{1}, \overline{2}\}$, $\overline{0} = \{\ldots, -6, -3, 0, 3, 6, \ldots\}$ since $3 \equiv 0 \modulo{3}, -6 \equiv 0 \modulo{3}$, $\overline{1} = \{\ldots,-5, -2, 1, 4,\ldots\}
+    , \overline{2} = \{\ldots, -4, -1, 2, 5, \ldots\}$. \\ 
+    All integers are in $\overline{0}, \overline{1}, \ldots, \overline{n-1}$ under $\modulo{n}$. \\ 
+    Let $x \in \Z$ then $k \leq \frac{x}{n} < k + 1$ for some \emph{unique} $k \in \Z$, then $0 \leq \frac{x}{n} - k < 1, 0 \leq x - kn < n$ and since $k$ is an integer, 
+    $0 \leq x - kn \leq n-1$ so $\overline{x} = \overline{x-kn}$ which is one of our $n$ classes on our list. \\ 
+    For $x,y \in \{0,1,2,\ldots, n-1\}$ if $x \neq y$ then $\overline{x} \neq \overline{y}$. In words, if $x$ is not equal 
+    to $y$ then the equivalence classes of $x$ and $y$ are not equal. \\ 
+    Suppose $\overline{x} = \overline{y}$ then $x \equiv y \modulo{n}, x = y + kn, k \in \Z$. If $k \geq 1, y + kn \geq n$. 
+    This is due to $y \geq 0, kn \geq n$ so $x \geq n$ which is a contradiction 
+    so $y + kn \geq n$ since $n \not \in \{0,1,2,\ldots,n-1\}$. If $k \leq -1, y+ kn < 0$. 
+    This is due to $y < n, kn \leq -n$ so $x < 0$ which is a contradiction so $y + kn < 0$. \\ 
+    So if $k=0, x=y$. If the numbers were equal, they would be in the same equivalence class or 
+    vice versa, so these equivalence classes are \emph{distinct}. So we have proven that $\Z_n$ is a set with $n$ elements. \\ 
+    Firstly, we have to prove that the binary operation $+$ is well-defined. Say that $\overline{x_1} = \overline{x_2}$  and $\overline{y_1} = \overline{y_2}$, we want to show 
+    that $\overline{x_1 + y_1} = \overline{x_2 + y_2}$. Since $x_1 \equiv x_2 \modulo{n}, x_1 = x_2 + kn, k \in \Z$ and $y_1 \equiv y_2 \modulo{n}, 
+    y_1 = y_2 + jn, j \in \Z$ so $x_1 + y_1 = x_2 + y_2 + n(k+j)$. This is equivalent to $x_1 + y_1 \equiv x_2 + y_2 \modulo{n}$, therefore $\overline{x_1 + y_1} = \overline{x_2 + y_2}$. 
+    So $+$ is well-defined. Now we will check the group axioms. 
+    \begin{description}
+        \item[Closed] $\forall \overline{x}, \overline{y}  \in \Z_n, x + y \in \Z$ since $\Z$ is closed under $+$. 
+        \item[Associativity] 
+        \begin{align*}
+        \overline{x} + \left(\overline{y} + \overline{z}\right) &= \overline{x} + \overline{y + z} \\  
+        &= \overline{x + (y+z)} \\ 
+        &= \overline{(x+y) +z } = \overline{x+y} + \overline{z} \\ 
+        &= \left(\overline{x}+\overline{y}\right) + \overline{z} \\ 
+        \end{align*}
+        So $\Z_n$ is associative under $+$
+        \item[Identity] $\forall \overline{x} \in \Z_n, \overline{0} + \overline{x} = \overline{0+x} = \overline{x}$ and $\overline{x} + \overline{0}
+        \overline{x+0} = \overline{x}$
+        \item[Inverses] $\forall \overline{x} \in \Z_n, \overline{x} + \overline{-x} = \overline{x-x} = \overline{0}$ and $\overline{-x} + \overline{x} = \overline{-x+x} = \overline{0}$
+        \end{description}
+        So $\left(\Z_n, +\right)$ is a group with $n$ elements. \\ 
+        Now, the generator is $\overline{1}$ since $\underbrace{\overline{1} + \overline{1} + \ldots \overline{1}}_{k \ \text{times}} = \overline{1 + 1 + \ldots + 1} = \overline{k}$
+        so $\Z_n$ is cyclic.
+\end{proof}
+\begin{lemma}
+    Let $n \in \Z, n \geq 1$. Let $x,y \in \Z_n$. Then $x + y = y + x$
+\end{lemma}
+\begin{proof}
+    Let $x,y \in \Z_n$, then there exists some $a,b \in \Z$ such that $x = \overline{a}, y = \overline{b}$. 
+    \begin{align}
+        x + y &= \overline{a} + \overline{b} \\ 
+        &= \overline{a+b} \\
+        &= \overline{b+a} \\
+        &= \overline{b} + \overline{a} \\
+        &= y + x
+    \end{align}
+\end{proof}
+By this Lemma, $\left(\Z_n, +\right)$ is Abelian.
+\newpage 
+\section{Multiplication Modulo $n$}
+\begin{theorem}
+    Let $n \in \Z, n \geq 1$ and let $a,b,a',b' \in \Z$ and assume $\overline{a} = \overline{a'}, \overline{b}
+     = \overline{b'}$. Then $\overline{ab} = \overline{a'b'}$       
+\end{theorem}
+\begin{proof}
+    Let $a,b,a',b' \in \Z$, assuming that $\overline{a} = \overline{a'}, \overline{b}
+     = \overline{b'}$. Since $a \equiv a' \modulo{n}$ (Theorem~\ref{thm:arb}) and $b \equiv b' \modulo{n}$ , therefore $a - a' = qn, q \in \Z$ and 
+     $b - b' = jn, j \in \Z$, multiplying the first equation by $b$ and adding the second equation $a'$ times we get $ab - a'b + a'b - a'b' = (qb+a'j)n$ which satisfies 
+     $ab \equiv a'b' \modulo{n}$ therefore $\overline{ab} = \overline{a'b'}$.
+\end{proof}
+Now, we can define an operation on $\Z_n$ called \emph{multplication modulo} $n$, given by $\overline{a}\overline{b} = \overline{ab}$. 
+\begin{lemma}
+    Let $n \in \Z, n \geq 1$. The set $\Z_n$ under multplication modulo $n$ satisfies the group axioms of 
+    closure, associativity and identity for a group. If $n=1$, it satisfies the inverse axiom too but for $n \geq 2$, it does 
+    not. 
+\end{lemma}
+\begin{proof}
+    Firstly, we will consider an example, $\Z_4$ to illustrate the case of why $n \geq 2$ does not satisfy the inverse axiom. 
+    So the Cayley Table of $\Z_4$ is given as: \\ 
+    \begin{array}{c|c|c|c|c}
+        \cdot & 0 & 1 & 2 & 3 \\ 
+        \hline 
+        0 & 0 & 0 & 0 & 0 \\ 
+        \hline
+        1 & 0 & 1 & 2 & 3 \\ 
+        \hline
+        2 & 0 & 2 & 0 & 2 \\ 
+        \hline
+        3 & 0 & 3 & 2 & 1
+    \end{array} \\ 
+    The overlines denoting the equivalence class are omitted simply because it does not look as clean and
+    $\cdot$ represents multiplication modulo $n$. Now, 
+\end{proof}
+\section{Isomorphisms}
+\end{document}
