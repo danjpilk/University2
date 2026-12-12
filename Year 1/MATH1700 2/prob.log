@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.29)  8 DEC 2026 16:57
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.29)  8 DEC 2026 17:13
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -937,9 +937,9 @@ Chapter 10.
 
 ] [18]) (./chapters/Chapter 17/chap17.tex [19]
 Chapter 11.
-) [20
+[20
 
-] (./prob.aux)
+]) [21] (./prob.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
@@ -948,18 +948,18 @@ Package rerunfilecheck Info: File `prob.out' has not changed.
 (rerunfilecheck)             Checksum: C0ACA102CDE0992745B9D7AFF30F4276;3387.
  ) 
 Here is how much of TeX's memory you used:
- 42458 strings out of 468183
- 995865 string characters out of 5430427
- 1553243 words of memory out of 5000000
- 70835 multiletter control sequences out of 15000+600000
- 641420 words of font info for 125 fonts, out of 8000000 for 9000
+ 42465 strings out of 468183
+ 995944 string characters out of 5430427
+ 1553304 words of memory out of 5000000
+ 70838 multiletter control sequences out of 15000+600000
+ 641471 words of font info for 126 fonts, out of 8000000 for 9000
  430 hyphenation exceptions out of 8191
  107i,15n,110p,1055b,1495s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><e:/TeX/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on prob.pdf (21 pages, 232846 bytes).
+Output written on prob.pdf (22 pages, 239141 bytes).
 PDF statistics:
- 317 PDF objects out of 1000 (max. 8388607)
- 259 compressed objects within 3 object streams
- 66 named destinations out of 1000 (max. 500000)
+ 323 PDF objects out of 1000 (max. 8388607)
+ 264 compressed objects within 3 object streams
+ 68 named destinations out of 1000 (max. 500000)
  39077 words of extra memory for PDF output out of 42996 (max. 10000000)
 

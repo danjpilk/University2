@@ -188,7 +188,7 @@
 \letcs\originald{\encodingdefault\string\d}
 \DeclareRobustCommand*{\d}[1]{\ifmmode\mathop{}\!\mathrm{d} #1\else\expandafter\originald #1\fi}
 % Derivative, optional order argument
-\newcommand{\deriv}[3][\relax]{
+\newcommand{\derivv}[3][\relax]{
   \ifstrempty{#1}{
     \frac{\mathrm{d} #2}{\mathrm{d} #3}
   }{
@@ -213,4 +213,12 @@
 
 \newcommand{\modulo}[1]{
   \left(\text{mod} \ {#1}\right)
+}
+
+\newcommand{\dv}[3]{
+  \ifstrempty{#1}{
+    \frac{\mathrm{d} #2}{\mathrm{d} #3}
+  }{
+    \frac{\mathrm{d}^{#1} #2}{\mathrm{d} #3^{#1}}
+  }
 }

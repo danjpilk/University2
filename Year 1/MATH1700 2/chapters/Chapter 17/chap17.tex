@@ -6,5 +6,24 @@
     is given by: 
     \[ M_X(t) = \E (e^{Xt}) \]
 \end{definition}
-
+Recall Series Expansion: 
+\[ e^{Xt} = 1 + Xt + \frac{(Xt)^2}{2!} + \cdots \]
+We can expect $M_X(t)$ to be a series expansion in $t$ such that the coefficient of $\frac{t^r}{r!} = \E (X^r)$. 
+By differentiating $M_X(t)$ $r$ times, setting $t = 0$ yields $\E(X^r)$ 
+\[ \E(X^r) = \dv{r}{}{t} \left(M_X(t)\right)\vline_{t=0}\] 
+for $r = 0,1,2, \ldots$. Since $\E(X^r)$ is the $r$th moment of $X$, evaluating $M_X(t)$ requires knowing 
+the distribution $p_X(x)$ or $f_X(x)$ 
+\begin{example}
+    Given $p_X(x) = e^{-\lambda}\left(\frac{\lambda^x}{x!}\right)$, $x = 0,1,2, \ldots$ then: 
+    \begin{align*}
+        M_X(t) &= \E(e^{Xt}) \\ 
+        \E(e^{xt}) &= \sum_{x=0}^{\infty}e^{xt} p_X(x) \\ 
+        &= \sum_{x=0}^{\infty} e^{xt} e^{-\lambda} \frac{\lambda^x}{x!} \\ 
+        &= e^{-\lambda}\sum_{x=0}^{\infty} \frac{\left(\lambda e^t\right)^x}{x!} \\ 
+        &= e^{-\lambda} \exp \left(\lambda e^t\right) \\ 
+        &= \exp\left(\lambda \left(e^t - 1\right)\right)
+    \end{align*}
+So $M_X(t) = \exp\left(\lambda \left(e^t - 1\right)\right)$, $M_X(0) = exp\left(\lambda \left(e^0 - 1\right)\right) = 1$. 
+To obtain higher moments we differentiate 
+\end{example}
 \end{document}

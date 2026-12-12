@@ -1,8 +1,8 @@
 # Fdb version 4
-["pdflatex"] 1796749060.85165 "e:/University/TeXed Lecture Notes/Year 1/MATH1700 2/prob.tex" "prob.pdf" "prob" 1796749063.30425 0
+["pdflatex"] 1796749996.24921 "e:/University/TeXed Lecture Notes/Year 1/MATH1700 2/prob.tex" "prob.pdf" "prob" 1796749998.87286 0
   "chapters/Chapter 1/chap1.tex" 1794042108 107 a43500cb23c4071c0ea103cc1b14b283 ""
   "chapters/Chapter 12/chap12.tex" 1796038189 3150 ee4509df6d6d2da288fec01bc2e82472 ""
-  "chapters/Chapter 17/chap17.tex" 1796749057 322 e8cbf5d3a350d0ea702969d6716e3093 ""
+  "chapters/Chapter 17/chap17.tex" 1796749993 1491 c4410e20a1b572f66afbc2d5188914d6 ""
   "chapters/Chapter 2/chap2.tex" 1794042107 107 61c0b555cb0b5463f5524d3b5212261b ""
   "chapters/Chapter 3/chap3.tex" 1794042106 106 9ea2332f1704b7405cb51cd80b78e3c5 ""
   "chapters/Chapter 4/chap4.tex" 1794042104 106 ca4e1be17b50524fc1d36549ce6562f2 ""
@@ -257,13 +257,13 @@
   "e:/TeX/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790701725 407213 b3445d910e92a59bdcb8b13c95ab424a ""
   "e:/TeX/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790701864 3467749 82cee1b67f0e7808646f1d09d9a66be3 ""
   "e:/TeX/texlive/2026/texmf.cnf" 1790701715 713 e69b156964470283e0530f5060668171 ""
-  "e:/University/TeXed Lecture Notes/Year 1/MATH1700 2/prob.tex" 1796749057 766 3dbc6d31175fb8c504f775bb6dd89cec ""
+  "e:/University/TeXed Lecture Notes/Year 1/MATH1700 2/prob.tex" 1796749992 766 3dbc6d31175fb8c504f775bb6dd89cec ""
   "lecture-preamble.tex" 1793127845 769 fe9bfa2f2b180a17f846b6eee7624d83 ""
-  "preamble.tex" 1796748890 6393 ac93061d53c49035e473652572fdf82d ""
-  "prob.aux" 1796749063 3397 bf73c54b44901bd1d02f1aa6841e06ad "pdflatex"
-  "prob.out" 1796749063 3387 c0aca102cde0992745b9d7aff30f4276 "pdflatex"
-  "prob.tex" 1796749057 766 3dbc6d31175fb8c504f775bb6dd89cec ""
-  "prob.toc" 1796749063 1584 777538c708b874693910d0c62ec0206c "pdflatex"
+  "preamble.tex" 1796749552 6544 239d3791ca2ab09a146ebd5f55f55e57 ""
+  "prob.aux" 1796749998 3397 744bf21f5d8f86aefeda023a02cd43f3 "pdflatex"
+  "prob.out" 1796749998 3387 c0aca102cde0992745b9d7aff30f4276 "pdflatex"
+  "prob.tex" 1796749992 766 3dbc6d31175fb8c504f775bb6dd89cec ""
+  "prob.toc" 1796749998 1584 777538c708b874693910d0c62ec0206c "pdflatex"
   (generated)
   "prob.aux"
   "prob.log"
